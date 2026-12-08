@@ -1,0 +1,19 @@
+{
+  "name": "hookclip",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Per-user, per-job automated video editing: Clerk auth -> job queue -> Vast.ai GPU worker -> ffmpeg-skill steps -> S3-compatible output.",
+  "engines": {
+    "node": ">=22.6.0"
+  },
+  "scripts": {
+    "start": "node --experimental-strip-types --no-warnings --env-file-if-exists=.env src/main.ts",
+    "test": "node --experimental-strip-types --no-warnings --env-file-if-exists=.env --test \"test/*.test.ts\"",
+    "vet": "node --experimental-strip-types --no-warnings --env-file-if-exists=.env tools/vet.ts",
+    "e2e": "python tools/verify_worker.py"
+  },
+  "dependencies": {
+    "postgres": "^3.4.10"
+  }
+}

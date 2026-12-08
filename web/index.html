@@ -1,0 +1,413 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>HookClip — Editor Video Otomatis</title>
+    <link rel="stylesheet" href="/web/app.css" />
+    <script type="module" src="/web/app.js"></script>
+    <!-- Clerk. The publishable key is safe in the browser; the secret never is.
+         Clerk 6 split UI components into @clerk/ui; app.js passes its ctor to
+         clerk.load(). The data attribute only constructs window.Clerk. -->
+    <script
+      async
+      crossorigin="anonymous"
+      src="[CLERK_CDN_URL]/npm/@clerk/ui@1/dist/ui.browser.js"
+    ></script>
+    <script
+      async
+      crossorigin="anonymous"
+      data-clerk-publishable-key="[CLERK_PUBLISHABLE_KEY]"
+      src="[CLERK_CDN_URL]/npm/@clerk/clerk-js@6/dist/clerk.browser.js"
+    ></script>
+  </head>
+  <body>
+    <!-- Signed-out view -->
+    <main id="gate" class="gate">
+      <div class="gate-card">
+        <div class="gate-brand" aria-hidden="true">
+          <svg
+            class="icon"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.7"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M20.2 6 3 11l-.9-2.4c-.3-1.1.3-2.2 1.3-2.5l13.5-4c1.1-.3 2.2.3 2.5 1.3Z" />
+            <path d="m6.2 5.3 3.1 3.9" />
+            <path d="m12.4 3.4 3.1 4" />
+            <path d="M3 11h18v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z" />
+          </svg>
+        </div>
+        <h1 class="gate-title">HookClip</h1>
+        <p class="gate-sub">
+          Editor video otomatis: potong, reframe, dan ekspor dalam satu alur.
+        </p>
+        <div id="clerk-signin"></div>
+        <p id="gate-note" class="gate-note" hidden></p>
+      </div>
+    </main>
+
+    <!-- Signed-in view -->
+    <main id="app" class="shell" hidden>
+      <header class="topbar">
+        <div class="brand">
+          <span class="brand-mark" aria-hidden="true">
+            <svg
+              class="icon"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.7"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M20.2 6 3 11l-.9-2.4c-.3-1.1.3-2.2 1.3-2.5l13.5-4c1.1-.3 2.2.3 2.5 1.3Z" />
+              <path d="m6.2 5.3 3.1 3.9" />
+              <path d="m12.4 3.4 3.1 4" />
+              <path d="M3 11h18v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z" />
+            </svg>
+          </span>
+          <span class="brand-name">HookClip</span>
+          <span class="brand-tag">Video otomatis</span>
+        </div>
+        <div class="topbar-right">
+          <span id="who" class="who"></span>
+          <svg
+            class="icon"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.7"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <circle cx="12" cy="12" r="9" />
+            <circle cx="12" cy="10" r="3" />
+            <path d="M6.8 18.2c1.1-2.1 2.9-3.2 5.2-3.2s4.1 1.1 5.2 3.2" />
+          </svg>
+          <button id="signout" class="btn btn-ghost" type="button">Keluar</button>
+        </div>
+      </header>
+
+      <div class="layout">
+        <div class="col-main">
+          <section class="card" aria-label="Sumber video">
+            <div class="card-head">
+              <span class="step-chip">1</span>
+              <svg
+                class="icon"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.7"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71" />
+                <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71" />
+              </svg>
+              <div>
+                <h2 class="card-title">Sumber video</h2>
+                <p class="card-sub">Pilih sumber video yang akan diedit.</p>
+              </div>
+            </div>
+
+            <div class="card-body">
+              <div class="row">
+                <label class="field">
+                  <span class="field-label">Dari mana videonya?</span>
+                  <select id="source-kind" class="control">
+                    <option value="url">Tautan video (diunduh otomatis)</option>
+                    <option value="upload">Unggah berkas dari perangkat</option>
+                  </select>
+                </label>
+              </div>
+
+              <div id="source-url" class="row">
+                <label class="field field--grow">
+                  <span class="field-label">Tautan video</span>
+                  <input id="url-input" class="control" type="url" placeholder="https://..." />
+                  <span class="hint">Tautan publik atau langsung; server mengunduhnya otomatis.</span>
+                </label>
+              </div>
+
+              <div id="source-upload" class="row" hidden>
+                <label class="field field--grow">
+                  <span class="field-label">Berkas video</span>
+                  <span class="file-control">
+                    <input id="file-input" type="file" accept="video/*,.srt" multiple />
+                  </span>
+                  <span class="hint">Satu video; tambahkan berkas .srt bila memakai subtitle.</span>
+                </label>
+              </div>
+
+              <p id="upload-status" class="status-note" role="status" aria-live="polite" hidden></p>
+            </div>
+          </section>
+
+          <section class="card" aria-label="Langkah editing">
+            <div class="card-head">
+              <span class="step-chip">2</span>
+              <svg
+                class="icon"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.7"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <line x1="21" y1="4" x2="14" y2="4" />
+                <line x1="10" y1="4" x2="3" y2="4" />
+                <line x1="21" y1="12" x2="12" y2="12" />
+                <line x1="8" y1="12" x2="3" y2="12" />
+                <line x1="21" y1="20" x2="16" y2="20" />
+                <line x1="12" y1="20" x2="3" y2="20" />
+                <line x1="14" y1="2" x2="14" y2="6" />
+                <line x1="8" y1="10" x2="8" y2="14" />
+                <line x1="16" y1="18" x2="16" y2="22" />
+              </svg>
+              <div>
+                <h2 class="card-title">Langkah editing</h2>
+                <p class="card-sub">
+                  Tidak perlu menulis perintah FFmpeg. Pilih opsi; urutan di bawah adalah urutan
+                  eksekusi.
+                </p>
+              </div>
+            </div>
+
+            <div class="card-body">
+              <div class="row">
+                <label class="field">
+                  <span class="field-label">Potong klip</span>
+                  <select id="opt-trim-preset" class="control">
+                    <option value="none">Tidak dipotong</option>
+                    <option value="head_tail">Pakai rentang di bawah</option>
+                  </select>
+                  <span class="hint">Mulai dan selesai hanya berlaku saat rentang dipilih.</span>
+                </label>
+                <label class="field">
+                  <span class="field-label">Mulai (detik)</span>
+                  <input id="opt-trim-start" class="control" type="number" min="0" step="0.5" value="0" />
+                </label>
+                <label class="field">
+                  <span class="field-label">Selesai (detik)</span>
+                  <input id="opt-trim-end" class="control" type="number" min="0" step="0.5" value="0" />
+                </label>
+              </div>
+
+              <div class="row">
+                <label class="field">
+                  <span class="field-label">Rasio / reframe</span>
+                  <select id="opt-aspect" class="control">
+                    <option value="keep">Biarkan apa adanya</option>
+                    <option value="9:16">9:16 (vertikal)</option>
+                    <option value="1:1">1:1 (persegi)</option>
+                    <option value="16:9">16:9 (lebar)</option>
+                    <option value="4:5">4:5 (portrait)</option>
+                  </select>
+                </label>
+                <label class="field">
+                  <span class="field-label">Cara menyesuaikan</span>
+                  <select id="opt-fit" class="control">
+                    <option value="pad">Bingkai (pad)</option>
+                    <option value="crop">Potong tepi (crop)</option>
+                    <option value="blur">Latar blur</option>
+                  </select>
+                  <span class="hint">Hanya dipakai bila rasio diubah.</span>
+                </label>
+              </div>
+
+              <div class="row">
+                <label class="field">
+                  <span class="field-label">Warna</span>
+                  <select id="opt-look" class="control">
+                    <option value="none">Tanpa perubahan</option>
+                    <option value="warm">Hangat</option>
+                    <option value="cool">Dingin</option>
+                    <option value="mono">Hitam-putih</option>
+                    <option value="vivid">Lebih cerah</option>
+                    <option value="sdr">Konversi HDR ke SDR</option>
+                  </select>
+                </label>
+                <label class="field">
+                  <span class="field-label">Audio</span>
+                  <select id="opt-audio" class="control">
+                    <option value="none">Tanpa perubahan</option>
+                    <option value="voice">Perjelas suara</option>
+                    <option value="denoise">Kurangi bising</option>
+                    <option value="voice+denoise">Keduanya</option>
+                  </select>
+                </label>
+              </div>
+
+              <div class="row">
+                <label class="field">
+                  <span class="field-label">Judul di layar</span>
+                  <select id="opt-graphics" class="control">
+                    <option value="none">Tidak ada</option>
+                    <option value="hook">Hook pembuka</option>
+                    <option value="title">Judul utama</option>
+                    <option value="lower-third">Nama / jabatan</option>
+                    <option value="countdown">Hitung mundur</option>
+                    <option value="progress">Bar progres</option>
+                  </select>
+                </label>
+                <label class="field field--grow">
+                  <span class="field-label">Teks judul</span>
+                  <input
+                    id="opt-graphics-title"
+                    class="control"
+                    type="text"
+                    maxlength="120"
+                    placeholder="mis. Cara cepat editing"
+                  />
+                  <span class="hint">Wajib diisi bila memilih judul di layar.</span>
+                </label>
+              </div>
+
+              <div class="row">
+                <label class="field">
+                  <span class="field-label">Teks subtitle (opsional)</span>
+                  <select id="opt-captions" class="control">
+                    <option value="none">Tidak ada</option>
+                    <option value="classic">Klasik</option>
+                    <option value="bold-white">Putih tebal</option>
+                    <option value="neon-pop">Neon pop</option>
+                    <option value="karaoke-word">Karaoke kata</option>
+                    <option value="karaoke-sweep">Karaoke sapu</option>
+                    <option value="boxing">Boxing</option>
+                    <option value="capsule">Kapsul</option>
+                    <option value="shadow-soft">Bayangan lembut</option>
+                    <option value="outline-thick">Garis tebal</option>
+                    <option value="top-banner">Banner atas</option>
+                    <option value="cinematic">Sinematik</option>
+                    <option value="retro-vhs">Retro VHS</option>
+                    <option value="neon-green">Neon hijau</option>
+                    <option value="fire">Api</option>
+                    <option value="ice">Es</option>
+                    <option value="gold">Emas</option>
+                    <option value="black-box">Kotak hitam</option>
+                    <option value="pop-yellow">Kuning pop</option>
+                    <option value="slide-up">Slide naik</option>
+                    <option value="center-title">Judul tengah</option>
+                    <option value="karaoke-pop">Karaoke pop</option>
+                  </select>
+                  <span class="hint">Butuh berkas .srt yang ikut diunggah.</span>
+                </label>
+                <label class="field">
+                  <span class="field-label">Transisi</span>
+                  <select id="opt-transition" class="control">
+                    <option value="none">Tanpa</option>
+                    <option value="fade">Fade</option>
+                    <option value="fadefast">Fade cepat</option>
+                    <option value="fadeslow">Fade lambat</option>
+                  </select>
+                </label>
+                <label class="field">
+                  <span class="field-label">Kecepatan</span>
+                  <select id="opt-speed" class="control">
+                    <option value="1">Normal</option>
+                    <option value="0.5">0.5x (lambat)</option>
+                    <option value="0.75">0.75x</option>
+                    <option value="1.5">1.5x</option>
+                    <option value="2">2x (cepat)</option>
+                  </select>
+                </label>
+              </div>
+
+              <div class="row">
+                <label class="field">
+                  <span class="field-label">Kualitas ekspor</span>
+                  <select id="opt-quality" class="control">
+                    <option value="18">Tinggi (berkas besar)</option>
+                    <option value="23">Seimbang</option>
+                    <option value="28">Kecil (hemat data)</option>
+                  </select>
+                </label>
+                <label class="field">
+                  <span class="field-label">Format tujuan</span>
+                  <select id="opt-deliver" class="control">
+                    <option value="reels">Reels</option>
+                    <option value="tiktok">TikTok</option>
+                    <option value="shorts">YouTube Shorts</option>
+                    <option value="youtube">YouTube</option>
+                    <option value="x">X</option>
+                    <option value="linkedin">LinkedIn</option>
+                    <option value="facebook">Facebook</option>
+                    <option value="prores">ProRes (master)</option>
+                  </select>
+                </label>
+                <label class="field">
+                  <span class="field-label">Pakai GPU</span>
+                  <select id="opt-gpu" class="control">
+                    <option value="true">Ya (lebih cepat)</option>
+                    <option value="false">Tidak (CPU)</option>
+                  </select>
+                </label>
+              </div>
+
+              <div class="row actions">
+                <button id="start" class="btn btn-primary" type="button">
+                  <svg
+                    class="icon"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.7"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="M8 5.5v13l11-6.5Z" />
+                  </svg>
+                  Mulai proses
+                </button>
+                <button id="reset" class="btn btn-ghost" type="button">Setel ulang</button>
+              </div>
+              <p id="form-status" class="status-note" aria-live="polite" hidden></p>
+            </div>
+          </section>
+        </div>
+
+        <aside class="col-side">
+          <section class="card" aria-label="Pekerjaan Saya">
+            <div class="card-head">
+              <span class="step-chip">3</span>
+              <svg
+                class="icon"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.7"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M8 6h13" />
+                <path d="M8 12h13" />
+                <path d="M8 18h13" />
+                <path d="M3 6h.01" />
+                <path d="M3 12h.01" />
+                <path d="M3 18h.01" />
+              </svg>
+              <div>
+                <h2 class="card-title">Pekerjaan Saya</h2>
+                <p class="card-sub">Antrean berjalan otomatis; hasil muncul di sini.</p>
+              </div>
+            </div>
+            <div class="card-body">
+              <ul id="jobs" class="jobs"></ul>
+            </div>
+          </section>
+        </aside>
+      </div>
+    </main>
+  </body>
+</html>

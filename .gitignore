@@ -1,0 +1,33 @@
+# Local state and secrets — never commit
+.env
+.env.*
+!.env.example
+*.log
+
+# Dependencies & virtual environments
+node_modules/
+.venv/
+venv/
+
+# Build & framework output
+.next/
+dist/
+build/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Cloned third-party checkouts used only for verification runs
+.refs/
+
+# Local binaries and logs (e.g. cloudflared.exe)
+.tools/
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

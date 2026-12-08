@@ -1,0 +1,2216 @@
+{
+  ".agents/skills/vastai/__init__.py": {
+    "mtime": 1796455030.6927807,
+    "seen": 1796462867.2651875,
+    "ast_hash": "6e8f55ffe84e3d71eb097c3fcdf088e7",
+    "semantic_hash": ""
+  },
+  ".agents/skills/vastai/_base.py": {
+    "mtime": 1796455030.6927807,
+    "seen": 1796462867.265194,
+    "ast_hash": "d88e4e45297862c167056faac286081a",
+    "semantic_hash": ""
+  },
+  ".agents/skills/vastai/_user_agent.py": {
+    "mtime": 1796455030.6927807,
+    "seen": 1796462867.2651968,
+    "ast_hash": "6ea004c271e1cf55422fd43ad8012eed",
+    "semantic_hash": ""
+  },
+  ".agents/skills/vastai/agent_harnesses.json": {
+    "mtime": 1796455030.6927807,
+    "seen": 1796462867.2651987,
+    "ast_hash": "82757ee7f2ada0dc417d2cd27ab6f4f9",
+    "semantic_hash": ""
+  },
+  ".agents/skills/vastai/api/__init__.py": {
+    "mtime": 1796455030.694298,
+    "seen": 1796462867.2652001,
+    "ast_hash": "510248a1fc1aa065285a37c4821d1ed8",
+    "semantic_hash": ""
+  },
+  ".agents/skills/vastai/api/auth.py": {
+    "mtime": 1796455030.694298,
+    "seen": 1796462867.2652013,
+    "ast_hash": "e938d7876e333517fd7fddd340cc944f",
+    "semantic_hash": ""
+  },
+  ".agents/skills/vastai/api/billing.py": {
+    "mtime": 1796455030.694298,
+    "seen": 1796462867.265203,
+    "ast_hash": "396a392d31311dc63d2a58d8d774166e",
+    "semantic_hash": ""
+  },
+  ".agents/skills/vastai/api/client.py": {
+    "mtime": 1796455030.694298,
+    "seen": 1796462867.2652044,
+    "ast_hash": "03d1f47c0d3062cf182203b31ae05ce1",
+    "semantic_hash": ""
+  },
+  ".agents/skills/vastai/api/deployments.py": {
+    "mtime": 1796455030.694298,
+    "seen": 1796462867.2652059,
+    "ast_hash": "08f575738fc75181641728bb480034d5",
+    "semantic_hash": ""
+  },
+  ".agents/skills/vastai/api/endpoints.py": {
+    "mtime": 1796455030.6958091,
+    "seen": 1796462867.2652068,
+    "ast_hash": "9ebea30531380047739d10c7a0ba259e",
+    "semantic_hash": ""
+  },
+  ".agents/skills/vastai/api/instances.py": {
+    "mtime": 1796455030.6958091,
+    "seen": 1796462867.265208,
+    "ast_hash": "a3442936539e68502a1d027125da6b2a",
+    "semantic_hash": ""
+  },
+  ".agents/skills/vastai/api/keys.py": {
+    "mtime": 1796455030.6958091,
+    "seen": 1796462867.2652097,
+    "ast_hash": "ca87508bdf2e2a3231b3b27d54e25561",
+    "semantic_hash": ""
+  },
+  ".agents/skills/vastai/api/machines.py": {
+    "mtime": 1796455030.6958091,
+    "seen": 1796462867.2652109,
+    "ast_hash": "5345f36eeb24ae1c102fe132ea379baa",
+    "semantic_hash": ""
+  },
+  ".agents/skills/vastai/api/metrics.py": {
+    "mtime": 1796455030.6973355,
+    "seen": 1796462867.2652118,
+    "ast_hash": "bc8b9a16f5741e8cc6e1b1001759733b",
+    "semantic_hash": ""
+  },
+  ".agents/skills/vastai/api/offers.py": {
+    "mtime": 1796455030.6973355,
+    "seen": 1796462867.2652133,
+    "ast_hash": "6f13d7653cb60053a1d9aebade60792f",
+    "semantic_hash": ""
+  },
+  ".agents/skills/vastai/api/price_increase.py": {
+    "mtime": 1796455030.6973355,
+    "seen": 1796462867.2652142,
+    "ast_hash": "632d927e1a17096afc5d392f810152b7",
+    "semantic_hash": ""
+  },
+  ".agents/skills/vastai/api/query.py": {
+    "mtime": 1796455030.6973355,
+    "seen": 1796462867.2652154,
+    "ast_hash": "f9681e72ea5b8089f9702d7b3892e1d0",
+    "semantic_hash": ""
+  },
+  ".agents/skills/vastai/api/storage.py": {
+    "mtime": 1796455030.6988492,
+    "seen": 1796462867.2652166,
+    "ast_hash": "27c2c68aa1eca01465ed8cf0b867ee30",
+    "semantic_hash": ""
+  },
+  ".agents/skills/vastai/api/teams.py": {
+    "mtime": 1796455030.6988492,
+    "seen": 1796462867.2652178,
+    "ast_hash": "02084b57440783198d4d6609b4bccec7",
+    "semantic_hash": ""
+  },
+  ".agents/skills/vastai/async_/__init__.py": {
+    "mtime": 1796455030.6988492,
+    "seen": 1796462867.2652187,
+    "ast_hash": "02d6b1bc950442731f6d4a6f1d1eed8d",
+    "semantic_hash": ""
+  },
+  ".agents/skills/vastai/async_/client.py": {
+    "mtime": 1796455030.6988492,
+    "seen": 1796462867.2652202,
+    "ast_hash": "f7f2f257b08ecd8b50861eabbb160d57",
+    "semantic_hash": ""
+  },
+  ".agents/skills/vastai/async_/results.py": {
+    "mtime": 1796455030.6988492,
+    "seen": 1796462867.265221,
+    "ast_hash": "dad155f46d6af5d59862ca123da7acc4",
+    "semantic_hash": ""
+  },
+  ".agents/skills/vastai/cli/__init__.py": {
+    "mtime": 1796455030.700362,
+    "seen": 1796462867.2652225,
+    "ast_hash": "3697b9545002d39c18dfd3549130b19a",
+    "semantic_hash": ""
+  },
+  ".agents/skills/vastai/cli/commands/__init__.py": {
+    "mtime": 1796455030.700362,
+    "seen": 1796462867.2652237,
+    "ast_hash": "6c02c02e46d98fb07ee64132269da2e3",
+    "semantic_hash": ""
+  },
+  ".agents/skills/vastai/cli/commands/auth.py": {
+    "mtime": 1796455030.700362,
+    "seen": 1796462867.265225,
+    "ast_hash": "08042524d6e6dbed8dc590a984b4c5e1",
+    "semantic_hash": ""
+  },
+  ".agents/skills/vastai/cli/commands/benchmarks.py": {
+    "mtime": 1796455030.7018726,
+    "seen": 1796462867.265226,
+    "ast_hash": "13442db71500b92dc73b4b4fa40b0a6f",
+    "semantic_hash": ""
+  },
+  ".agents/skills/vastai/cli/commands/billing.py": {
+    "mtime": 1796455030.7018726,
+    "seen": 1796462867.2652273,
+    "ast_hash": "53ad74a008d683a7aba28d43bb429a9d",
+    "semantic_hash": ""
+  },
+  ".agents/skills/vastai/cli/commands/deployments.py": {
+    "mtime": 1796455030.7028775,
+    "seen": 1796462867.2652283,
+    "ast_hash": "5d696e947cf84599d9dcba2d73c81b5e",
+    "semantic_hash": ""
+  },
+  ".agents/skills/vastai/cli/commands/endpoints.py": {
+    "mtime": 1796455030.7028775,
+    "seen": 1796462867.2652295,
+    "ast_hash": "6f8e4a6118f39cd4c8e416c48b7f6a5a",
+    "semantic_hash": ""
+  },
+  ".agents/skills/vastai/cli/commands/instances.py": {
+    "mtime": 1796455030.7028775,
+    "seen": 1796462867.2652307,
+    "ast_hash": "dab80fddc6c0b8112a88e80cb04a4a7b",
+    "semantic_hash": ""
+  },
+  ".agents/skills/vastai/cli/commands/keys.py": {
+    "mtime": 1796455030.7028775,
+    "seen": 1796462867.2652318,
+    "ast_hash": "bce4fc5ab51dd0f5750994efe06c64f2",
+    "semantic_hash": ""
+  },
+  ".agents/skills/vastai/cli/commands/machines.py": {
+    "mtime": 1796455030.7028775,
+    "seen": 1796462867.2652328,
+    "ast_hash": "ffcedcf8356f966311043a5f0369caf2",
+    "semantic_hash": ""
+  },
+  ".agents/skills/vastai/cli/commands/metrics.py": {
+    "mtime": 1796455030.7047105,
+    "seen": 1796462867.265234,
+    "ast_hash": "538a3e0a6fdf692fc3b2c56a304f0463",
+    "semantic_hash": ""
+  },
+  ".agents/skills/vastai/cli/commands/misc.py": {
+    "mtime": 1796455030.7047105,
+    "seen": 1796462867.2652352,
+    "ast_hash": "546ab1c0bd054e4b8e91621d7c520407",
+    "semantic_hash": ""
+  },
+  ".agents/skills/vastai/cli/commands/offers.py": {
+    "mtime": 1796455030.7047105,
+    "seen": 1796462867.2652361,
+    "ast_hash": "53a5def66519d8e243f7ea9e03a428b5",
+    "semantic_hash": ""
+  },
+  ".agents/skills/vastai/cli/commands/price_increase.py": {
+    "mtime": 1796455030.7047105,
+    "seen": 1796462867.2652376,
+    "ast_hash": "fbf196995812bc9b0e5e91735b7cec8d",
+    "semantic_hash": ""
+  },
+  ".agents/skills/vastai/cli/commands/repl.py": {
+    "mtime": 1796455030.7062223,
+    "seen": 1796462867.2652385,
+    "ast_hash": "e964a147389cf7f6944a210f7ff521a3",
+    "semantic_hash": ""
+  },
+  ".agents/skills/vastai/cli/commands/storage.py": {
+    "mtime": 1796455030.7062223,
+    "seen": 1796462867.2652397,
+    "ast_hash": "2031974425e85329c1f108fa615dcdb2",
+    "semantic_hash": ""
+  },
+  ".agents/skills/vastai/cli/commands/teams.py": {
+    "mtime": 1796455030.7062223,
+    "seen": 1796462867.2652407,
+    "ast_hash": "f3fcbdd65ecc80907c7e91471b66934b",
+    "semantic_hash": ""
+  },
+  ".agents/skills/vastai/cli/commands/uninstall.py": {
+    "mtime": 1796455030.7062223,
+    "seen": 1796462867.2652419,
+    "ast_hash": "cd91f673bf6ff0e978c942b0a72aff71",
+    "semantic_hash": ""
+  },
+  ".agents/skills/vastai/cli/commands/update.py": {
+    "mtime": 1796455030.7062223,
+    "seen": 1796462867.2652428,
+    "ast_hash": "b411fbb185f8220eb27ff7d07699e427",
+    "semantic_hash": ""
+  },
+  ".agents/skills/vastai/cli/display.py": {
+    "mtime": 1796455030.7077322,
+    "seen": 1796462867.2652442,
+    "ast_hash": "07e43c1eb514b30b77344c2d51a880c9",
+    "semantic_hash": ""
+  },
+  ".agents/skills/vastai/cli/main.py": {
+    "mtime": 1796455030.7077322,
+    "seen": 1796462867.2652452,
+    "ast_hash": "4f6de9febc962a2193472b5d74e8e20a",
+    "semantic_hash": ""
+  },
+  ".agents/skills/vastai/cli/parser.py": {
+    "mtime": 1796455030.7077322,
+    "seen": 1796462867.2652469,
+    "ast_hash": "99e14d336e11a57e8ecacc9d92477271",
+    "semantic_hash": ""
+  },
+  ".agents/skills/vastai/cli/repl/__init__.py": {
+    "mtime": 1796455030.7077322,
+    "seen": 1796462867.265248,
+    "ast_hash": "68948727b383807e2f347ba5f9480537",
+    "semantic_hash": ""
+  },
+  ".agents/skills/vastai/cli/repl/bridge.py": {
+    "mtime": 1796455030.7092407,
+    "seen": 1796462867.2652493,
+    "ast_hash": "2c318c24925e1b77e4fbfa0c03ea14ae",
+    "semantic_hash": ""
+  },
+  ".agents/skills/vastai/cli/repl/catalog.py": {
+    "mtime": 1796455030.7092407,
+    "seen": 1796462867.2652502,
+    "ast_hash": "660d97d3c84134d80870231379cf7a02",
+    "semantic_hash": ""
+  },
+  ".agents/skills/vastai/cli/repl/completion.py": {
+    "mtime": 1796455030.7092407,
+    "seen": 1796462867.2652514,
+    "ast_hash": "129dfee0a66f4790e45fe56c4d1c64e8",
+    "semantic_hash": ""
+  },
+  ".agents/skills/vastai/cli/repl/session.py": {
+    "mtime": 1796455030.7092407,
+    "seen": 1796462867.2652526,
+    "ast_hash": "9ac78070a3163e7b835d8de76cc2f9e9",
+    "semantic_hash": ""
+  },
+  ".agents/skills/vastai/cli/self_test/__init__.py": {
+    "mtime": 1796455030.7107527,
+    "seen": 1796462867.2652538,
+    "ast_hash": "8ecda33197821c96857748ce4b84d93e",
+    "semantic_hash": ""
+  },
+  ".agents/skills/vastai/cli/self_test/machine_diagnostics.py": {
+    "mtime": 1796455030.7107527,
+    "seen": 1796462867.265255,
+    "ast_hash": "a5e91c4ddff00c3dd41755ebfdc33b28",
+    "semantic_hash": ""
+  },
+  ".agents/skills/vastai/cli/self_test/runtime_diagnostics.py": {
+    "mtime": 1796455030.7107527,
+    "seen": 1796462867.265256,
+    "ast_hash": "56cb07a13774576db248b9ddf5184c99",
+    "semantic_hash": ""
+  },
+  ".agents/skills/vastai/cli/self_test/support_bundle.py": {
+    "mtime": 1796455030.7107527,
+    "seen": 1796462867.2652571,
+    "ast_hash": "a8e20b0ddf4f39762490e1e5afbabf03",
+    "semantic_hash": ""
+  },
+  ".agents/skills/vastai/cli/selfupdate.py": {
+    "mtime": 1796455030.7122667,
+    "seen": 1796462867.2652583,
+    "ast_hash": "15f57fb5cfbfb3092fe0260ffad25549",
+    "semantic_hash": ""
+  },
+  ".agents/skills/vastai/cli/util.py": {
+    "mtime": 1796455030.712794,
+    "seen": 1796462867.2652595,
+    "ast_hash": "c62b5444b42e2f453d5c8cc70fd0e745",
+    "semantic_hash": ""
+  },
+  ".agents/skills/vastai/cli/utils.py": {
+    "mtime": 1796455030.712794,
+    "seen": 1796462867.2652612,
+    "ast_hash": "929a40af3025892d387ca553b9228fed",
+    "semantic_hash": ""
+  },
+  ".agents/skills/vastai/data/__init__.py": {
+    "mtime": 1796455030.713304,
+    "seen": 1796462867.2652621,
+    "ast_hash": "da08abb98ead04d6e7ed1308ee6069a2",
+    "semantic_hash": ""
+  },
+  ".agents/skills/vastai/data/deployment.py": {
+    "mtime": 1796455030.713304,
+    "seen": 1796462867.265263,
+    "ast_hash": "0d0312d302ea3036c12b2d5ff9fe8ecb",
+    "semantic_hash": ""
+  },
+  ".agents/skills/vastai/data/endpoint.py": {
+    "mtime": 1796455030.713304,
+    "seen": 1796462867.2652643,
+    "ast_hash": "ca1663b370c1baefaf0aa6f788057f67",
+    "semantic_hash": ""
+  },
+  ".agents/skills/vastai/data/instance.py": {
+    "mtime": 1796455030.713304,
+    "seen": 1796462867.2652655,
+    "ast_hash": "0134e7f02bd61784f7f5d47bfb8cc678",
+    "semantic_hash": ""
+  },
+  ".agents/skills/vastai/data/offer.py": {
+    "mtime": 1796455030.7148125,
+    "seen": 1796462867.2652667,
+    "ast_hash": "eb2098202e0704b6e943b66697fb1b80",
+    "semantic_hash": ""
+  },
+  ".agents/skills/vastai/data/query.py": {
+    "mtime": 1796455030.7148125,
+    "seen": 1796462867.2652678,
+    "ast_hash": "ccb6467173cf8025c83876163cbc6a57",
+    "semantic_hash": ""
+  },
+  ".agents/skills/vastai/data/workergroup.py": {
+    "mtime": 1796455030.7148125,
+    "seen": 1796462867.265269,
+    "ast_hash": "0e15b46e50b83f3f54bb1a71d414d178",
+    "semantic_hash": ""
+  },
+  ".agents/skills/vastai/pdf/__init__.py": {
+    "mtime": 1796455030.7148125,
+    "seen": 1796462867.2652702,
+    "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "semantic_hash": ""
+  },
+  ".agents/skills/vastai/pdf/vast_pdf.py": {
+    "mtime": 1796455030.7163239,
+    "seen": 1796462867.2652712,
+    "ast_hash": "fb89de6bd2e13914e14c728a7fb5775a",
+    "semantic_hash": ""
+  },
+  ".agents/skills/vastai/pdf/watcher.sh": {
+    "mtime": 1796455030.7163239,
+    "seen": 1796462867.2652726,
+    "ast_hash": "d095422fe7a9fcff460a73d8bfd24e49",
+    "semantic_hash": ""
+  },
+  ".agents/skills/vastai/sdk.py": {
+    "mtime": 1796455030.7178347,
+    "seen": 1796462867.2652738,
+    "ast_hash": "8e452691be911f5ef0793881aab14459",
+    "semantic_hash": ""
+  },
+  ".agents/skills/vastai/serverless/__init__.py": {
+    "mtime": 1796455030.7178347,
+    "seen": 1796462867.2652752,
+    "ast_hash": "1f8018e5daf14839f285d48ecabde144",
+    "semantic_hash": ""
+  },
+  ".agents/skills/vastai/serverless/client/__init__.py": {
+    "mtime": 1796455030.7178347,
+    "seen": 1796462867.2652764,
+    "ast_hash": "e3d5bf8dd187f840f8aec3eb5631d68d",
+    "semantic_hash": ""
+  },
+  ".agents/skills/vastai/serverless/client/client.py": {
+    "mtime": 1796455030.7178347,
+    "seen": 1796462867.2652774,
+    "ast_hash": "1fe36f6df82cd6e72b10f7e4a4df3fdd",
+    "semantic_hash": ""
+  },
+  ".agents/skills/vastai/serverless/client/connection.py": {
+    "mtime": 1796455030.7193463,
+    "seen": 1796462867.2652788,
+    "ast_hash": "93435c8a6bee5e32ed2fdbde69086657",
+    "semantic_hash": ""
+  },
+  ".agents/skills/vastai/serverless/client/endpoint.py": {
+    "mtime": 1796455030.7193463,
+    "seen": 1796462867.2652798,
+    "ast_hash": "6cc6908147436ecfb2c6bdd2ada60920",
+    "semantic_hash": ""
+  },
+  ".agents/skills/vastai/serverless/client/managed.py": {
+    "mtime": 1796455030.7193463,
+    "seen": 1796462867.2652807,
+    "ast_hash": "4888739797ffc365a1fca266106d9193",
+    "semantic_hash": ""
+  },
+  ".agents/skills/vastai/serverless/client/request_status.py": {
+    "mtime": 1796455030.7193463,
+    "seen": 1796462867.2652826,
+    "ast_hash": "0df516d43e3290479c27ac24f9fbdb88",
+    "semantic_hash": ""
+  },
+  ".agents/skills/vastai/serverless/client/session.py": {
+    "mtime": 1796455030.7208588,
+    "seen": 1796462867.2652836,
+    "ast_hash": "dec41e7a9e02c36fa44627f416041485",
+    "semantic_hash": ""
+  },
+  ".agents/skills/vastai/serverless/client/worker.py": {
+    "mtime": 1796455030.7208588,
+    "seen": 1796462867.2652848,
+    "ast_hash": "e249eb94dc0e3c2726253f2ab4371d39",
+    "semantic_hash": ""
+  },
+  ".agents/skills/vastai/serverless/remote/__init__.py": {
+    "mtime": 1796455030.7208588,
+    "seen": 1796462867.265286,
+    "ast_hash": "3e7c5cdf2ea94361231d402e911507cc",
+    "semantic_hash": ""
+  },
+  ".agents/skills/vastai/serverless/remote/base.py": {
+    "mtime": 1796455030.7208588,
+    "seen": 1796462867.2652872,
+    "ast_hash": "6de2ada6bbadccccf374b9d47629e8fa",
+    "semantic_hash": ""
+  },
+  ".agents/skills/vastai/serverless/remote/deploy.py": {
+    "mtime": 1796455030.7223697,
+    "seen": 1796462867.265288,
+    "ast_hash": "8959202a843d3c0737ab559e9757fbdd",
+    "semantic_hash": ""
+  },
+  ".agents/skills/vastai/serverless/remote/serialization.py": {
+    "mtime": 1796455030.7223697,
+    "seen": 1796462867.2652898,
+    "ast_hash": "1ed443854b2017c2a3b58a94e0846e6b",
+    "semantic_hash": ""
+  },
+  ".agents/skills/vastai/serverless/remote/serve.py": {
+    "mtime": 1796455030.7228806,
+    "seen": 1796462867.265291,
+    "ast_hash": "72441ad18759a1442458cdb5190f98e7",
+    "semantic_hash": ""
+  },
+  ".agents/skills/vastai/serverless/remote/serve_deployment.py": {
+    "mtime": 1796455030.7233934,
+    "seen": 1796462867.2652924,
+    "ast_hash": "7eed6a5e91368b12a46500d0109e22fb",
+    "semantic_hash": ""
+  },
+  ".agents/skills/vastai/serverless/remote/utils.py": {
+    "mtime": 1796455030.7233934,
+    "seen": 1796462867.2652936,
+    "ast_hash": "1e3820ad9d3c79d67c87778e2909219c",
+    "semantic_hash": ""
+  },
+  ".agents/skills/vastai/serverless/server/__init__.py": {
+    "mtime": 1796455030.7233934,
+    "seen": 1796462867.2652946,
+    "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "semantic_hash": ""
+  },
+  ".agents/skills/vastai/serverless/server/lib/__init__.py": {
+    "mtime": 1796455030.7233934,
+    "seen": 1796462867.265296,
+    "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "semantic_hash": ""
+  },
+  ".agents/skills/vastai/serverless/server/lib/backend.py": {
+    "mtime": 1796455030.7249048,
+    "seen": 1796462867.2652972,
+    "ast_hash": "174cfe43d47b3efe8d1c786e3b1bb00f",
+    "semantic_hash": ""
+  },
+  ".agents/skills/vastai/serverless/server/lib/data_types.py": {
+    "mtime": 1796455030.7249048,
+    "seen": 1796462867.265299,
+    "ast_hash": "dea686c065f7687115bb2d49c8a93e5b",
+    "semantic_hash": ""
+  },
+  ".agents/skills/vastai/serverless/server/lib/metrics.py": {
+    "mtime": 1796455030.7249048,
+    "seen": 1796462867.2653005,
+    "ast_hash": "6ca20eaad6684a84cbf5bbbd1682064a",
+    "semantic_hash": ""
+  },
+  ".agents/skills/vastai/serverless/server/lib/server.py": {
+    "mtime": 1796455030.7249048,
+    "seen": 1796462867.2653017,
+    "ast_hash": "cb9072935d1fb6d5354a2c383834a8d9",
+    "semantic_hash": ""
+  },
+  ".agents/skills/vastai/serverless/server/worker.py": {
+    "mtime": 1796455030.7264154,
+    "seen": 1796462867.265303,
+    "ast_hash": "785b2b7cd86e2c157f0ecf12ce860eeb",
+    "semantic_hash": ""
+  },
+  ".agents/skills/vastai/sync/__init__.py": {
+    "mtime": 1796455030.7264154,
+    "seen": 1796462867.2653039,
+    "ast_hash": "576ee395b18a8694a92e5ac90ec39bc5",
+    "semantic_hash": ""
+  },
+  ".agents/skills/vastai/sync/client.py": {
+    "mtime": 1796455030.7264154,
+    "seen": 1796462867.265305,
+    "ast_hash": "2398db5da15aae34822f9740661c3589",
+    "semantic_hash": ""
+  },
+  ".agents/skills/vastai/sync/results.py": {
+    "mtime": 1796455030.7264154,
+    "seen": 1796462867.2653065,
+    "ast_hash": "6cdef1a2f8b6155c2bc8a8a3efb62a24",
+    "semantic_hash": ""
+  },
+  ".agents/skills/vastai/utils.py": {
+    "mtime": 1796455030.7264154,
+    "seen": 1796462867.2653074,
+    "ast_hash": "adb428fb1a005e0bca893e9f24abd463",
+    "semantic_hash": ""
+  },
+  ".claude/settings.local.json": {
+    "mtime": 1796617178.8933775,
+    "seen": 1796622489.8223882,
+    "ast_hash": "f2efeb4fdd290c3436251c75f794344b",
+    "semantic_hash": ""
+  },
+  ".claude/skills/vastai/__init__.py": {
+    "mtime": 1796455030.6927807,
+    "seen": 1796462867.2653098,
+    "ast_hash": "6e8f55ffe84e3d71eb097c3fcdf088e7",
+    "semantic_hash": ""
+  },
+  ".claude/skills/vastai/_base.py": {
+    "mtime": 1796455030.6927807,
+    "seen": 1796462867.2653108,
+    "ast_hash": "d88e4e45297862c167056faac286081a",
+    "semantic_hash": ""
+  },
+  ".claude/skills/vastai/_user_agent.py": {
+    "mtime": 1796455030.6927807,
+    "seen": 1796462867.265312,
+    "ast_hash": "6ea004c271e1cf55422fd43ad8012eed",
+    "semantic_hash": ""
+  },
+  ".claude/skills/vastai/agent_harnesses.json": {
+    "mtime": 1796455030.6927807,
+    "seen": 1796462867.265313,
+    "ast_hash": "82757ee7f2ada0dc417d2cd27ab6f4f9",
+    "semantic_hash": ""
+  },
+  ".claude/skills/vastai/api/__init__.py": {
+    "mtime": 1796455030.694298,
+    "seen": 1796462867.265314,
+    "ast_hash": "510248a1fc1aa065285a37c4821d1ed8",
+    "semantic_hash": ""
+  },
+  ".claude/skills/vastai/api/auth.py": {
+    "mtime": 1796455030.694298,
+    "seen": 1796462867.2653153,
+    "ast_hash": "e938d7876e333517fd7fddd340cc944f",
+    "semantic_hash": ""
+  },
+  ".claude/skills/vastai/api/billing.py": {
+    "mtime": 1796455030.694298,
+    "seen": 1796462867.2653167,
+    "ast_hash": "396a392d31311dc63d2a58d8d774166e",
+    "semantic_hash": ""
+  },
+  ".claude/skills/vastai/api/client.py": {
+    "mtime": 1796455030.694298,
+    "seen": 1796462867.2653177,
+    "ast_hash": "03d1f47c0d3062cf182203b31ae05ce1",
+    "semantic_hash": ""
+  },
+  ".claude/skills/vastai/api/deployments.py": {
+    "mtime": 1796455030.694298,
+    "seen": 1796462867.2653186,
+    "ast_hash": "08f575738fc75181641728bb480034d5",
+    "semantic_hash": ""
+  },
+  ".claude/skills/vastai/api/endpoints.py": {
+    "mtime": 1796455030.6958091,
+    "seen": 1796462867.2653196,
+    "ast_hash": "9ebea30531380047739d10c7a0ba259e",
+    "semantic_hash": ""
+  },
+  ".claude/skills/vastai/api/instances.py": {
+    "mtime": 1796455030.6958091,
+    "seen": 1796462867.265321,
+    "ast_hash": "a3442936539e68502a1d027125da6b2a",
+    "semantic_hash": ""
+  },
+  ".claude/skills/vastai/api/keys.py": {
+    "mtime": 1796455030.6958091,
+    "seen": 1796462867.2653222,
+    "ast_hash": "ca87508bdf2e2a3231b3b27d54e25561",
+    "semantic_hash": ""
+  },
+  ".claude/skills/vastai/api/machines.py": {
+    "mtime": 1796455030.6958091,
+    "seen": 1796462867.2653232,
+    "ast_hash": "5345f36eeb24ae1c102fe132ea379baa",
+    "semantic_hash": ""
+  },
+  ".claude/skills/vastai/api/metrics.py": {
+    "mtime": 1796455030.6973355,
+    "seen": 1796462867.2653244,
+    "ast_hash": "bc8b9a16f5741e8cc6e1b1001759733b",
+    "semantic_hash": ""
+  },
+  ".claude/skills/vastai/api/offers.py": {
+    "mtime": 1796455030.6973355,
+    "seen": 1796462867.2653255,
+    "ast_hash": "6f13d7653cb60053a1d9aebade60792f",
+    "semantic_hash": ""
+  },
+  ".claude/skills/vastai/api/price_increase.py": {
+    "mtime": 1796455030.6973355,
+    "seen": 1796462867.2653265,
+    "ast_hash": "632d927e1a17096afc5d392f810152b7",
+    "semantic_hash": ""
+  },
+  ".claude/skills/vastai/api/query.py": {
+    "mtime": 1796455030.6973355,
+    "seen": 1796462867.265328,
+    "ast_hash": "f9681e72ea5b8089f9702d7b3892e1d0",
+    "semantic_hash": ""
+  },
+  ".claude/skills/vastai/api/storage.py": {
+    "mtime": 1796455030.6988492,
+    "seen": 1796462867.265329,
+    "ast_hash": "27c2c68aa1eca01465ed8cf0b867ee30",
+    "semantic_hash": ""
+  },
+  ".claude/skills/vastai/api/teams.py": {
+    "mtime": 1796455030.6988492,
+    "seen": 1796462867.26533,
+    "ast_hash": "02084b57440783198d4d6609b4bccec7",
+    "semantic_hash": ""
+  },
+  ".claude/skills/vastai/async_/__init__.py": {
+    "mtime": 1796455030.6988492,
+    "seen": 1796462867.2653313,
+    "ast_hash": "02d6b1bc950442731f6d4a6f1d1eed8d",
+    "semantic_hash": ""
+  },
+  ".claude/skills/vastai/async_/client.py": {
+    "mtime": 1796455030.6988492,
+    "seen": 1796462867.2653325,
+    "ast_hash": "f7f2f257b08ecd8b50861eabbb160d57",
+    "semantic_hash": ""
+  },
+  ".claude/skills/vastai/async_/results.py": {
+    "mtime": 1796455030.6988492,
+    "seen": 1796462867.2653334,
+    "ast_hash": "dad155f46d6af5d59862ca123da7acc4",
+    "semantic_hash": ""
+  },
+  ".claude/skills/vastai/cli/__init__.py": {
+    "mtime": 1796455030.700362,
+    "seen": 1796462867.2653348,
+    "ast_hash": "3697b9545002d39c18dfd3549130b19a",
+    "semantic_hash": ""
+  },
+  ".claude/skills/vastai/cli/commands/__init__.py": {
+    "mtime": 1796455030.700362,
+    "seen": 1796462867.2653358,
+    "ast_hash": "6c02c02e46d98fb07ee64132269da2e3",
+    "semantic_hash": ""
+  },
+  ".claude/skills/vastai/cli/commands/auth.py": {
+    "mtime": 1796455030.700362,
+    "seen": 1796462867.2653372,
+    "ast_hash": "08042524d6e6dbed8dc590a984b4c5e1",
+    "semantic_hash": ""
+  },
+  ".claude/skills/vastai/cli/commands/benchmarks.py": {
+    "mtime": 1796455030.7018726,
+    "seen": 1796462867.2653387,
+    "ast_hash": "13442db71500b92dc73b4b4fa40b0a6f",
+    "semantic_hash": ""
+  },
+  ".claude/skills/vastai/cli/commands/billing.py": {
+    "mtime": 1796455030.7018726,
+    "seen": 1796462867.2653399,
+    "ast_hash": "53ad74a008d683a7aba28d43bb429a9d",
+    "semantic_hash": ""
+  },
+  ".claude/skills/vastai/cli/commands/deployments.py": {
+    "mtime": 1796455030.7028775,
+    "seen": 1796462867.2653413,
+    "ast_hash": "5d696e947cf84599d9dcba2d73c81b5e",
+    "semantic_hash": ""
+  },
+  ".claude/skills/vastai/cli/commands/endpoints.py": {
+    "mtime": 1796455030.7028775,
+    "seen": 1796462867.2653422,
+    "ast_hash": "6f8e4a6118f39cd4c8e416c48b7f6a5a",
+    "semantic_hash": ""
+  },
+  ".claude/skills/vastai/cli/commands/instances.py": {
+    "mtime": 1796455030.7028775,
+    "seen": 1796462867.2653434,
+    "ast_hash": "dab80fddc6c0b8112a88e80cb04a4a7b",
+    "semantic_hash": ""
+  },
+  ".claude/skills/vastai/cli/commands/keys.py": {
+    "mtime": 1796455030.7028775,
+    "seen": 1796462867.2653446,
+    "ast_hash": "bce4fc5ab51dd0f5750994efe06c64f2",
+    "semantic_hash": ""
+  },
+  ".claude/skills/vastai/cli/commands/machines.py": {
+    "mtime": 1796455030.7028775,
+    "seen": 1796462867.2653456,
+    "ast_hash": "ffcedcf8356f966311043a5f0369caf2",
+    "semantic_hash": ""
+  },
+  ".claude/skills/vastai/cli/commands/metrics.py": {
+    "mtime": 1796455030.7047105,
+    "seen": 1796462867.2653468,
+    "ast_hash": "538a3e0a6fdf692fc3b2c56a304f0463",
+    "semantic_hash": ""
+  },
+  ".claude/skills/vastai/cli/commands/misc.py": {
+    "mtime": 1796455030.7047105,
+    "seen": 1796462867.2653482,
+    "ast_hash": "546ab1c0bd054e4b8e91621d7c520407",
+    "semantic_hash": ""
+  },
+  ".claude/skills/vastai/cli/commands/offers.py": {
+    "mtime": 1796455030.7047105,
+    "seen": 1796462867.2653494,
+    "ast_hash": "53a5def66519d8e243f7ea9e03a428b5",
+    "semantic_hash": ""
+  },
+  ".claude/skills/vastai/cli/commands/price_increase.py": {
+    "mtime": 1796455030.7047105,
+    "seen": 1796462867.2653506,
+    "ast_hash": "fbf196995812bc9b0e5e91735b7cec8d",
+    "semantic_hash": ""
+  },
+  ".claude/skills/vastai/cli/commands/repl.py": {
+    "mtime": 1796455030.7062223,
+    "seen": 1796462867.265352,
+    "ast_hash": "e964a147389cf7f6944a210f7ff521a3",
+    "semantic_hash": ""
+  },
+  ".claude/skills/vastai/cli/commands/storage.py": {
+    "mtime": 1796455030.7062223,
+    "seen": 1796462867.2653532,
+    "ast_hash": "2031974425e85329c1f108fa615dcdb2",
+    "semantic_hash": ""
+  },
+  ".claude/skills/vastai/cli/commands/teams.py": {
+    "mtime": 1796455030.7062223,
+    "seen": 1796462867.2653544,
+    "ast_hash": "f3fcbdd65ecc80907c7e91471b66934b",
+    "semantic_hash": ""
+  },
+  ".claude/skills/vastai/cli/commands/uninstall.py": {
+    "mtime": 1796455030.7062223,
+    "seen": 1796462867.2653556,
+    "ast_hash": "cd91f673bf6ff0e978c942b0a72aff71",
+    "semantic_hash": ""
+  },
+  ".claude/skills/vastai/cli/commands/update.py": {
+    "mtime": 1796455030.7062223,
+    "seen": 1796462867.2653568,
+    "ast_hash": "b411fbb185f8220eb27ff7d07699e427",
+    "semantic_hash": ""
+  },
+  ".claude/skills/vastai/cli/display.py": {
+    "mtime": 1796455030.7077322,
+    "seen": 1796462867.2653577,
+    "ast_hash": "07e43c1eb514b30b77344c2d51a880c9",
+    "semantic_hash": ""
+  },
+  ".claude/skills/vastai/cli/main.py": {
+    "mtime": 1796455030.7077322,
+    "seen": 1796462867.2653592,
+    "ast_hash": "4f6de9febc962a2193472b5d74e8e20a",
+    "semantic_hash": ""
+  },
+  ".claude/skills/vastai/cli/parser.py": {
+    "mtime": 1796455030.7077322,
+    "seen": 1796462867.2653604,
+    "ast_hash": "99e14d336e11a57e8ecacc9d92477271",
+    "semantic_hash": ""
+  },
+  ".claude/skills/vastai/cli/repl/__init__.py": {
+    "mtime": 1796455030.7077322,
+    "seen": 1796462867.2653615,
+    "ast_hash": "68948727b383807e2f347ba5f9480537",
+    "semantic_hash": ""
+  },
+  ".claude/skills/vastai/cli/repl/bridge.py": {
+    "mtime": 1796455030.7092407,
+    "seen": 1796462867.265363,
+    "ast_hash": "2c318c24925e1b77e4fbfa0c03ea14ae",
+    "semantic_hash": ""
+  },
+  ".claude/skills/vastai/cli/repl/catalog.py": {
+    "mtime": 1796455030.7092407,
+    "seen": 1796462867.2653642,
+    "ast_hash": "660d97d3c84134d80870231379cf7a02",
+    "semantic_hash": ""
+  },
+  ".claude/skills/vastai/cli/repl/completion.py": {
+    "mtime": 1796455030.7092407,
+    "seen": 1796462867.2653654,
+    "ast_hash": "129dfee0a66f4790e45fe56c4d1c64e8",
+    "semantic_hash": ""
+  },
+  ".claude/skills/vastai/cli/repl/session.py": {
+    "mtime": 1796455030.7092407,
+    "seen": 1796462867.2653666,
+    "ast_hash": "9ac78070a3163e7b835d8de76cc2f9e9",
+    "semantic_hash": ""
+  },
+  ".claude/skills/vastai/cli/self_test/__init__.py": {
+    "mtime": 1796455030.7107527,
+    "seen": 1796462867.2653677,
+    "ast_hash": "8ecda33197821c96857748ce4b84d93e",
+    "semantic_hash": ""
+  },
+  ".claude/skills/vastai/cli/self_test/machine_diagnostics.py": {
+    "mtime": 1796455030.7107527,
+    "seen": 1796462867.2653692,
+    "ast_hash": "a5e91c4ddff00c3dd41755ebfdc33b28",
+    "semantic_hash": ""
+  },
+  ".claude/skills/vastai/cli/self_test/runtime_diagnostics.py": {
+    "mtime": 1796455030.7107527,
+    "seen": 1796462867.2653704,
+    "ast_hash": "56cb07a13774576db248b9ddf5184c99",
+    "semantic_hash": ""
+  },
+  ".claude/skills/vastai/cli/self_test/support_bundle.py": {
+    "mtime": 1796455030.7107527,
+    "seen": 1796462867.2653716,
+    "ast_hash": "a8e20b0ddf4f39762490e1e5afbabf03",
+    "semantic_hash": ""
+  },
+  ".claude/skills/vastai/cli/selfupdate.py": {
+    "mtime": 1796455030.7122667,
+    "seen": 1796462867.2653732,
+    "ast_hash": "15f57fb5cfbfb3092fe0260ffad25549",
+    "semantic_hash": ""
+  },
+  ".claude/skills/vastai/cli/util.py": {
+    "mtime": 1796455030.712794,
+    "seen": 1796462867.2653742,
+    "ast_hash": "c62b5444b42e2f453d5c8cc70fd0e745",
+    "semantic_hash": ""
+  },
+  ".claude/skills/vastai/cli/utils.py": {
+    "mtime": 1796455030.712794,
+    "seen": 1796462867.2653754,
+    "ast_hash": "929a40af3025892d387ca553b9228fed",
+    "semantic_hash": ""
+  },
+  ".claude/skills/vastai/data/__init__.py": {
+    "mtime": 1796455030.713304,
+    "seen": 1796462867.2653768,
+    "ast_hash": "da08abb98ead04d6e7ed1308ee6069a2",
+    "semantic_hash": ""
+  },
+  ".claude/skills/vastai/data/deployment.py": {
+    "mtime": 1796455030.713304,
+    "seen": 1796462867.265378,
+    "ast_hash": "0d0312d302ea3036c12b2d5ff9fe8ecb",
+    "semantic_hash": ""
+  },
+  ".claude/skills/vastai/data/endpoint.py": {
+    "mtime": 1796455030.713304,
+    "seen": 1796462867.2653794,
+    "ast_hash": "ca1663b370c1baefaf0aa6f788057f67",
+    "semantic_hash": ""
+  },
+  ".claude/skills/vastai/data/instance.py": {
+    "mtime": 1796455030.713304,
+    "seen": 1796462867.2653804,
+    "ast_hash": "0134e7f02bd61784f7f5d47bfb8cc678",
+    "semantic_hash": ""
+  },
+  ".claude/skills/vastai/data/offer.py": {
+    "mtime": 1796455030.7148125,
+    "seen": 1796462867.2653816,
+    "ast_hash": "eb2098202e0704b6e943b66697fb1b80",
+    "semantic_hash": ""
+  },
+  ".claude/skills/vastai/data/query.py": {
+    "mtime": 1796455030.7148125,
+    "seen": 1796462867.265383,
+    "ast_hash": "ccb6467173cf8025c83876163cbc6a57",
+    "semantic_hash": ""
+  },
+  ".claude/skills/vastai/data/workergroup.py": {
+    "mtime": 1796455030.7148125,
+    "seen": 1796462867.265384,
+    "ast_hash": "0e15b46e50b83f3f54bb1a71d414d178",
+    "semantic_hash": ""
+  },
+  ".claude/skills/vastai/pdf/__init__.py": {
+    "mtime": 1796455030.7148125,
+    "seen": 1796462867.2653852,
+    "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "semantic_hash": ""
+  },
+  ".claude/skills/vastai/pdf/vast_pdf.py": {
+    "mtime": 1796455030.7163239,
+    "seen": 1796462867.2653866,
+    "ast_hash": "fb89de6bd2e13914e14c728a7fb5775a",
+    "semantic_hash": ""
+  },
+  ".claude/skills/vastai/pdf/watcher.sh": {
+    "mtime": 1796455030.7163239,
+    "seen": 1796462867.2653875,
+    "ast_hash": "d095422fe7a9fcff460a73d8bfd24e49",
+    "semantic_hash": ""
+  },
+  ".claude/skills/vastai/sdk.py": {
+    "mtime": 1796455030.7178347,
+    "seen": 1796462867.2653887,
+    "ast_hash": "8e452691be911f5ef0793881aab14459",
+    "semantic_hash": ""
+  },
+  ".claude/skills/vastai/serverless/__init__.py": {
+    "mtime": 1796455030.7178347,
+    "seen": 1796462867.2653902,
+    "ast_hash": "1f8018e5daf14839f285d48ecabde144",
+    "semantic_hash": ""
+  },
+  ".claude/skills/vastai/serverless/client/__init__.py": {
+    "mtime": 1796455030.7178347,
+    "seen": 1796462867.265391,
+    "ast_hash": "e3d5bf8dd187f840f8aec3eb5631d68d",
+    "semantic_hash": ""
+  },
+  ".claude/skills/vastai/serverless/client/client.py": {
+    "mtime": 1796455030.7178347,
+    "seen": 1796462867.2653925,
+    "ast_hash": "1fe36f6df82cd6e72b10f7e4a4df3fdd",
+    "semantic_hash": ""
+  },
+  ".claude/skills/vastai/serverless/client/connection.py": {
+    "mtime": 1796455030.7193463,
+    "seen": 1796462867.265394,
+    "ast_hash": "93435c8a6bee5e32ed2fdbde69086657",
+    "semantic_hash": ""
+  },
+  ".claude/skills/vastai/serverless/client/endpoint.py": {
+    "mtime": 1796455030.7193463,
+    "seen": 1796462867.265395,
+    "ast_hash": "6cc6908147436ecfb2c6bdd2ada60920",
+    "semantic_hash": ""
+  },
+  ".claude/skills/vastai/serverless/client/managed.py": {
+    "mtime": 1796455030.7193463,
+    "seen": 1796462867.265396,
+    "ast_hash": "4888739797ffc365a1fca266106d9193",
+    "semantic_hash": ""
+  },
+  ".claude/skills/vastai/serverless/client/request_status.py": {
+    "mtime": 1796455030.7193463,
+    "seen": 1796462867.2653975,
+    "ast_hash": "0df516d43e3290479c27ac24f9fbdb88",
+    "semantic_hash": ""
+  },
+  ".claude/skills/vastai/serverless/client/session.py": {
+    "mtime": 1796455030.7208588,
+    "seen": 1796462867.2653987,
+    "ast_hash": "dec41e7a9e02c36fa44627f416041485",
+    "semantic_hash": ""
+  },
+  ".claude/skills/vastai/serverless/client/worker.py": {
+    "mtime": 1796455030.7208588,
+    "seen": 1796462867.2653997,
+    "ast_hash": "e249eb94dc0e3c2726253f2ab4371d39",
+    "semantic_hash": ""
+  },
+  ".claude/skills/vastai/serverless/remote/__init__.py": {
+    "mtime": 1796455030.7208588,
+    "seen": 1796462867.265402,
+    "ast_hash": "3e7c5cdf2ea94361231d402e911507cc",
+    "semantic_hash": ""
+  },
+  ".claude/skills/vastai/serverless/remote/base.py": {
+    "mtime": 1796455030.7208588,
+    "seen": 1796462867.2654035,
+    "ast_hash": "6de2ada6bbadccccf374b9d47629e8fa",
+    "semantic_hash": ""
+  },
+  ".claude/skills/vastai/serverless/remote/deploy.py": {
+    "mtime": 1796455030.7223697,
+    "seen": 1796462867.2654047,
+    "ast_hash": "8959202a843d3c0737ab559e9757fbdd",
+    "semantic_hash": ""
+  },
+  ".claude/skills/vastai/serverless/remote/serialization.py": {
+    "mtime": 1796455030.7223697,
+    "seen": 1796462867.265406,
+    "ast_hash": "1ed443854b2017c2a3b58a94e0846e6b",
+    "semantic_hash": ""
+  },
+  ".claude/skills/vastai/serverless/remote/serve.py": {
+    "mtime": 1796455030.7228806,
+    "seen": 1796462867.2654073,
+    "ast_hash": "72441ad18759a1442458cdb5190f98e7",
+    "semantic_hash": ""
+  },
+  ".claude/skills/vastai/serverless/remote/serve_deployment.py": {
+    "mtime": 1796455030.7233934,
+    "seen": 1796462867.2654083,
+    "ast_hash": "7eed6a5e91368b12a46500d0109e22fb",
+    "semantic_hash": ""
+  },
+  ".claude/skills/vastai/serverless/remote/utils.py": {
+    "mtime": 1796455030.7233934,
+    "seen": 1796462867.2654095,
+    "ast_hash": "1e3820ad9d3c79d67c87778e2909219c",
+    "semantic_hash": ""
+  },
+  ".claude/skills/vastai/serverless/server/__init__.py": {
+    "mtime": 1796455030.7233934,
+    "seen": 1796462867.2654107,
+    "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "semantic_hash": ""
+  },
+  ".claude/skills/vastai/serverless/server/lib/__init__.py": {
+    "mtime": 1796455030.7233934,
+    "seen": 1796462867.2654116,
+    "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "semantic_hash": ""
+  },
+  ".claude/skills/vastai/serverless/server/lib/backend.py": {
+    "mtime": 1796455030.7249048,
+    "seen": 1796462867.265413,
+    "ast_hash": "174cfe43d47b3efe8d1c786e3b1bb00f",
+    "semantic_hash": ""
+  },
+  ".claude/skills/vastai/serverless/server/lib/data_types.py": {
+    "mtime": 1796455030.7249048,
+    "seen": 1796462867.2654142,
+    "ast_hash": "dea686c065f7687115bb2d49c8a93e5b",
+    "semantic_hash": ""
+  },
+  ".claude/skills/vastai/serverless/server/lib/metrics.py": {
+    "mtime": 1796455030.7249048,
+    "seen": 1796462867.2654154,
+    "ast_hash": "6ca20eaad6684a84cbf5bbbd1682064a",
+    "semantic_hash": ""
+  },
+  ".claude/skills/vastai/serverless/server/lib/server.py": {
+    "mtime": 1796455030.7249048,
+    "seen": 1796462867.2654166,
+    "ast_hash": "cb9072935d1fb6d5354a2c383834a8d9",
+    "semantic_hash": ""
+  },
+  ".claude/skills/vastai/serverless/server/worker.py": {
+    "mtime": 1796455030.7264154,
+    "seen": 1796462867.265418,
+    "ast_hash": "785b2b7cd86e2c157f0ecf12ce860eeb",
+    "semantic_hash": ""
+  },
+  ".claude/skills/vastai/sync/__init__.py": {
+    "mtime": 1796455030.7264154,
+    "seen": 1796462867.265419,
+    "ast_hash": "576ee395b18a8694a92e5ac90ec39bc5",
+    "semantic_hash": ""
+  },
+  ".claude/skills/vastai/sync/client.py": {
+    "mtime": 1796455030.7264154,
+    "seen": 1796462867.2654202,
+    "ast_hash": "2398db5da15aae34822f9740661c3589",
+    "semantic_hash": ""
+  },
+  ".claude/skills/vastai/sync/results.py": {
+    "mtime": 1796455030.7264154,
+    "seen": 1796462867.2654214,
+    "ast_hash": "6cdef1a2f8b6155c2bc8a8a3efb62a24",
+    "semantic_hash": ""
+  },
+  ".claude/skills/vastai/utils.py": {
+    "mtime": 1796455030.7264154,
+    "seen": 1796462867.2654223,
+    "ast_hash": "adb428fb1a005e0bca893e9f24abd463",
+    "semantic_hash": ""
+  },
+  "package.json": {
+    "mtime": 1796459911.761269,
+    "seen": 1796462867.2654235,
+    "ast_hash": "a3c4aefb0b7b21f245239403825b2fcb",
+    "semantic_hash": ""
+  },
+  "skills-lock.json": {
+    "mtime": 1796625621.1042635,
+    "seen": 1796626641.6286743,
+    "ast_hash": "b8fe6a7b981bd7f14591ef4a6ba6a7f2",
+    "semantic_hash": ""
+  },
+  "src/api/router.ts": {
+    "mtime": 1796713133.0494819,
+    "seen": 1796713968.6040037,
+    "ast_hash": "3b29f17829ad7fe5ed655cbaae53618c",
+    "semantic_hash": ""
+  },
+  "src/auth.ts": {
+    "mtime": 1796456550.9324133,
+    "seen": 1796462867.265427,
+    "ast_hash": "44b899b0765ad2248c2b16f5dccb06e0",
+    "semantic_hash": ""
+  },
+  "src/callback.ts": {
+    "mtime": 1796449348.681888,
+    "seen": 1796462867.2654285,
+    "ast_hash": "19d811a7630e0bbf7a3b62d82e6690b3",
+    "semantic_hash": ""
+  },
+  "src/main.ts": {
+    "mtime": 1796460496.0178325,
+    "seen": 1796462867.2654297,
+    "ast_hash": "d0c39555e4f36628ee33d6385b58edda",
+    "semantic_hash": ""
+  },
+  "src/runner.ts": {
+    "mtime": 1796653823.310584,
+    "seen": 1796658467.3023348,
+    "ast_hash": "a48f8d80d0171e4a323ae6496c1a0760",
+    "semantic_hash": ""
+  },
+  "src/steps.ts": {
+    "mtime": 1796652913.1332827,
+    "seen": 1796658467.302336,
+    "ast_hash": "51f44944947ea3cac7247abd10cd3f58",
+    "semantic_hash": ""
+  },
+  "src/storage.ts": {
+    "mtime": 1796462512.4949803,
+    "seen": 1796462867.2654333,
+    "ast_hash": "41c362753a40e5541bfa1f83618c1a2d",
+    "semantic_hash": ""
+  },
+  "src/store.ts": {
+    "mtime": 1796645159.939008,
+    "seen": 1796645259.2759826,
+    "ast_hash": "d6f3252f63303f29a39bdc194657aa8b",
+    "semantic_hash": ""
+  },
+  "src/types.ts": {
+    "mtime": 1796648215.1239042,
+    "seen": 1796648623.7215576,
+    "ast_hash": "0b17a3b0df06caa53e4a70c73f595614",
+    "semantic_hash": ""
+  },
+  "src/vast.ts": {
+    "mtime": 1796653803.7960496,
+    "seen": 1796658467.3023424,
+    "ast_hash": "0d145fb122d5984bb2e9bf695d0bfc6e",
+    "semantic_hash": ""
+  },
+  "src/worker/run_job.py": {
+    "mtime": 1796648254.6939163,
+    "seen": 1796648623.7215605,
+    "ast_hash": "cc29726933e1c22f3c429a129f9e8dca",
+    "semantic_hash": ""
+  },
+  "test/api.test.ts": {
+    "mtime": 1796645191.0862103,
+    "seen": 1796645259.2759886,
+    "ast_hash": "0813c4e627a0c371c02d0afb54505469",
+    "semantic_hash": ""
+  },
+  "test/pghelper.ts": {
+    "mtime": 1796459701.662336,
+    "seen": 1796462867.2654405,
+    "ast_hash": "8ff030b59a50c5e2e8da84b80a71fc7f",
+    "semantic_hash": ""
+  },
+  "test/steps.test.ts": {
+    "mtime": 1796648384.299227,
+    "seen": 1796648623.7215688,
+    "ast_hash": "d1e074c01107b99c1fad862c209aad95",
+    "semantic_hash": ""
+  },
+  "test/store.test.ts": {
+    "mtime": 1796459719.3718345,
+    "seen": 1796462867.2654428,
+    "ast_hash": "e773336ba7ffb1cb09bafdf0b19037e6",
+    "semantic_hash": ""
+  },
+  "test/vast.test.ts": {
+    "mtime": 1796653910.057521,
+    "seen": 1796658467.3023565,
+    "ast_hash": "70f53cbe9bef59560711179dd4fdbbf5",
+    "semantic_hash": ""
+  },
+  "tools/emit_manifest.ts": {
+    "mtime": 1796450054.0770578,
+    "seen": 1796462867.2654452,
+    "ast_hash": "3657fd9d7d0905d2870b3e5e313eb44e",
+    "semantic_hash": ""
+  },
+  "tools/smoke.ts": {
+    "mtime": 1796460839.8448572,
+    "seen": 1796462867.2654464,
+    "ast_hash": "c389841a2361cba1bdcbb810a8a98177",
+    "semantic_hash": ""
+  },
+  "tools/verify_worker.py": {
+    "mtime": 1796709846.7915514,
+    "seen": 1796709963.9585073,
+    "ast_hash": "f5bd394e211872b12aeaeeda895bf33f",
+    "semantic_hash": ""
+  },
+  "tools/vet.ts": {
+    "mtime": 1796627569.64905,
+    "seen": 1796627692.6348667,
+    "ast_hash": "8c1270b69e684a91982180eac475fb2e",
+    "semantic_hash": ""
+  },
+  "web/app.css": {
+    "mtime": 1796464201.3246799,
+    "seen": 1796464529.9915776,
+    "ast_hash": "ceb9d98794f7b7835782e046cc658ae9",
+    "semantic_hash": ""
+  },
+  "web/app.js": {
+    "mtime": 1796645971.4316428,
+    "seen": 1796646213.8803072,
+    "ast_hash": "a77ec33e0a660694ee2d11e52e81a271",
+    "semantic_hash": ""
+  },
+  ".agents/skills/vastai/SKILL.md": {
+    "mtime": 1796455030.69127,
+    "seen": 1796462867.2654524,
+    "ast_hash": "8573e301b59fbbd1f3023a2d115a7198",
+    "semantic_hash": ""
+  },
+  ".claude/skills/vastai/SKILL.md": {
+    "mtime": 1796455030.69127,
+    "seen": 1796462867.2654536,
+    "ast_hash": "8573e301b59fbbd1f3023a2d115a7198",
+    "semantic_hash": ""
+  },
+  ".github/agents/coder.agent.md": {
+    "mtime": 1796447515.7920673,
+    "seen": 1796462867.2654545,
+    "ast_hash": "8ea8f84285721952122aaee5fba72d25",
+    "semantic_hash": ""
+  },
+  ".github/agents/planner.agent.md": {
+    "mtime": 1796447387.1762934,
+    "seen": 1796462867.265456,
+    "ast_hash": "dc0956051e8d6251d4b438627fc4c66c",
+    "semantic_hash": ""
+  },
+  ".github/agents/reviewer.agent.md": {
+    "mtime": 1796447535.1278605,
+    "seen": 1796462867.265457,
+    "ast_hash": "fff31e04a6e250d7bbf888d798c559f1",
+    "semantic_hash": ""
+  },
+  "README.md": {
+    "mtime": 1796653862.8836167,
+    "seen": 1796658467.3025177,
+    "ast_hash": "0d5ce6940cb6a97125b75ce010320d35",
+    "semantic_hash": ""
+  },
+  "web/index.html": {
+    "mtime": 1796645971.34686,
+    "seen": 1796646213.8803594,
+    "ast_hash": "9fff12bee9402161cdae3f36537f20c7",
+    "semantic_hash": ""
+  },
+  ".agents/skills/vastai/pdf/vast.ai-logo-50pct.png": {
+    "mtime": 1796455030.7148125,
+    "seen": 1796462867.2654605,
+    "ast_hash": "4df59187a596568fd6ba3630dda6add5",
+    "semantic_hash": ""
+  },
+  ".agents/skills/vastai/pdf/vast.ai-logo.png": {
+    "mtime": 1796455030.7163239,
+    "seen": 1796462867.2654617,
+    "ast_hash": "8ac4cf71398e6bcd64692f75905cb5e4",
+    "semantic_hash": ""
+  },
+  ".claude/skills/vastai/pdf/vast.ai-logo-50pct.png": {
+    "mtime": 1796455030.7148125,
+    "seen": 1796462867.2654629,
+    "ast_hash": "4df59187a596568fd6ba3630dda6add5",
+    "semantic_hash": ""
+  },
+  ".claude/skills/vastai/pdf/vast.ai-logo.png": {
+    "mtime": 1796455030.7163239,
+    "seen": 1796462867.265464,
+    "ast_hash": "8ac4cf71398e6bcd64692f75905cb5e4",
+    "semantic_hash": ""
+  },
+  "PLAN.md": {
+    "mtime": 1796713961.2819543,
+    "seen": 1796713968.6041903,
+    "ast_hash": "742ae0704ba01bab6a9d3406ad84927e",
+    "semantic_hash": ""
+  },
+  "test/runner.test.ts": {
+    "mtime": 1796653965.453038,
+    "seen": 1796658467.3023517,
+    "ast_hash": "20544fb219f5b81654b3fc93e40ff7b5",
+    "semantic_hash": ""
+  },
+  ".playwright-mcp/page-2026-12-05T13-49-03-656Z.yml": {
+    "mtime": 1796478543.6587343,
+    "seen": 1796571836.6175401,
+    "ast_hash": "df98fb8e48da088b743ae9b279790696",
+    "semantic_hash": ""
+  },
+  ".claude/_probe_root.html": {
+    "mtime": 1796478236.0255036,
+    "seen": 1796571836.617583,
+    "ast_hash": "cb66e2115512dc789f9382aa9b5fb8f3",
+    "semantic_hash": ""
+  },
+  ".vscode/settings.json": {
+    "mtime": 1796573497.7655797,
+    "seen": 1796622489.8225234,
+    "ast_hash": "5115535a13079892bfdf6ee9b7f9f29c",
+    "semantic_hash": ""
+  },
+  "tmp-eval.json": {
+    "mtime": 1796576231.535727,
+    "seen": 1796622489.8225532,
+    "ast_hash": "5e543256c480ac577d30f76f9120eb74",
+    "semantic_hash": ""
+  },
+  "tmp-import-result.json": {
+    "mtime": 1796575982.9737608,
+    "seen": 1796622489.8225546,
+    "ast_hash": "5e543256c480ac577d30f76f9120eb74",
+    "semantic_hash": ""
+  },
+  "ui/app/dashboard/page.tsx": {
+    "mtime": 1796705382.9925492,
+    "seen": 1796709312.4771352,
+    "ast_hash": "573f2c77f999a29fe82868444fe7bc81",
+    "semantic_hash": ""
+  },
+  "ui/app/globals.css": {
+    "mtime": 1796662048.1203477,
+    "seen": 1796703436.0095885,
+    "ast_hash": "b2be1831fcbe4e973febd9e42a6bb9b8",
+    "semantic_hash": ""
+  },
+  "ui/app/layout.tsx": {
+    "mtime": 1796662163.0053735,
+    "seen": 1796703436.00959,
+    "ast_hash": "801b10f0ba592fb65d48eb38ea0f0940",
+    "semantic_hash": ""
+  },
+  "ui/app/page.tsx": {
+    "mtime": 1796662309.296535,
+    "seen": 1796703436.0095916,
+    "ast_hash": "56b86bc1c3f52616e1bc8ee8ae14a279",
+    "semantic_hash": ""
+  },
+  "ui/app/providers.tsx": {
+    "mtime": 1796621184.6086018,
+    "seen": 1796622489.8225667,
+    "ast_hash": "427b83b21b59cbb0dbc333922bd7985b",
+    "semantic_hash": ""
+  },
+  "ui/app/sign-in/[[...rest]]/page.tsx": {
+    "mtime": 1796662162.9269495,
+    "seen": 1796703436.0095975,
+    "ast_hash": "857d04814f017ce278cfe2f0d6998fcf",
+    "semantic_hash": ""
+  },
+  "ui/app/sign-up/[[...rest]]/page.tsx": {
+    "mtime": 1796662162.9675794,
+    "seen": 1796703436.0095992,
+    "ast_hash": "c6c37376c9d6dd1db2ef9791e42cf7d4",
+    "semantic_hash": ""
+  },
+  "ui/components.json": {
+    "mtime": 1796620545.5713527,
+    "seen": 1796622489.82257,
+    "ast_hash": "aeb8b79d2cf5457d66708a11bd190c03",
+    "semantic_hash": ""
+  },
+  "ui/components/site/features.tsx": {
+    "mtime": 1796662263.3636978,
+    "seen": 1796703436.0096207,
+    "ast_hash": "33ed8f5953e718ba948f35934ad6e5e0",
+    "semantic_hash": ""
+  },
+  "ui/components/site/navbar.tsx": {
+    "mtime": 1796662309.1575253,
+    "seen": 1796703436.0096238,
+    "ast_hash": "53ecc8bd259ad9dfe2bf92400721c8ad",
+    "semantic_hash": ""
+  },
+  "ui/components/site/pipeline.tsx": {
+    "mtime": 1796662263.4170868,
+    "seen": 1796703436.0096254,
+    "ast_hash": "831fcf95a8de675883e5cd7f4b3b1957",
+    "semantic_hash": ""
+  },
+  "ui/components/ui/animated-beam.tsx": {
+    "mtime": 1796662130.9442945,
+    "seen": 1796703436.0096266,
+    "ast_hash": "fab538b9fe585a021f8db630a1c46b16",
+    "semantic_hash": ""
+  },
+  "ui/components/ui/animated-shiny-text.tsx": {
+    "mtime": 1796662150.7266023,
+    "seen": 1796703436.009628,
+    "ast_hash": "14029e7e3fffabc16ea90714e231922e",
+    "semantic_hash": ""
+  },
+  "ui/components/ui/animated-theme-toggler.tsx": {
+    "mtime": 1796642239.6564114,
+    "seen": 1796645259.2760835,
+    "ast_hash": "b3f42654b647568473703a38556360f3",
+    "semantic_hash": ""
+  },
+  "ui/components/ui/badge.tsx": {
+    "mtime": 1796662085.0086277,
+    "seen": 1796703436.009631,
+    "ast_hash": "42fdc09744e5db5d525cf8cad2f451b7",
+    "semantic_hash": ""
+  },
+  "ui/components/ui/bento-grid.tsx": {
+    "mtime": 1796662150.8142395,
+    "seen": 1796703436.0096323,
+    "ast_hash": "401f85192838b8bc35053716e130572f",
+    "semantic_hash": ""
+  },
+  "ui/components/ui/border-beam.tsx": {
+    "mtime": 1796662130.8781228,
+    "seen": 1796703436.0096335,
+    "ast_hash": "477a8f942ee348e4bbf58eb4eb7ef3f9",
+    "semantic_hash": ""
+  },
+  "ui/components/ui/button.tsx": {
+    "mtime": 1796662069.796714,
+    "seen": 1796703436.0096347,
+    "ast_hash": "a42cd9b5369bcb7c6a9b9987e7d400ea",
+    "semantic_hash": ""
+  },
+  "ui/components/ui/card.tsx": {
+    "mtime": 1796662070.0167787,
+    "seen": 1796703436.0096364,
+    "ast_hash": "c7e57a976ccc0671f48b5f7d4f27a212",
+    "semantic_hash": ""
+  },
+  "ui/components/ui/dot-pattern.tsx": {
+    "mtime": 1796662150.620916,
+    "seen": 1796703436.0096376,
+    "ast_hash": "ff8d6908ca1b8bad54d00bb1105e0f5d",
+    "semantic_hash": ""
+  },
+  "ui/components/ui/input.tsx": {
+    "mtime": 1796662070.056552,
+    "seen": 1796703436.0096405,
+    "ast_hash": "cb40b011c2e5e4f943121e04f6dece26",
+    "semantic_hash": ""
+  },
+  "ui/components/ui/label.tsx": {
+    "mtime": 1796662085.0387013,
+    "seen": 1796703436.0096433,
+    "ast_hash": "31a6af6f86213eac5d4f981ba5967464",
+    "semantic_hash": ""
+  },
+  "ui/components/ui/neon-gradient-card.tsx": {
+    "mtime": 1796662120.9878626,
+    "seen": 1796703436.009646,
+    "ast_hash": "8c755cb737eb8abcdb794e59434f3ee9",
+    "semantic_hash": ""
+  },
+  "ui/components/ui/orbiting-circles.tsx": {
+    "mtime": 1796662150.5926478,
+    "seen": 1796703436.0096471,
+    "ast_hash": "15cf8cc17f135bf33d83478f56eb9f07",
+    "semantic_hash": ""
+  },
+  "ui/components/ui/progress.tsx": {
+    "mtime": 1796662085.1049285,
+    "seen": 1796703436.00965,
+    "ast_hash": "ccdd5999d2a02325062dd04b907c52b9",
+    "semantic_hash": ""
+  },
+  "ui/components/ui/rainbow-button.tsx": {
+    "mtime": 1796662120.9167578,
+    "seen": 1796703436.0096512,
+    "ast_hash": "a64d6e80ada65536cc2323b910c16498",
+    "semantic_hash": ""
+  },
+  "ui/components/ui/select.tsx": {
+    "mtime": 1796662096.2023938,
+    "seen": 1796703436.0096521,
+    "ast_hash": "2b4087407093c795b7a443486abc7ef4",
+    "semantic_hash": ""
+  },
+  "ui/components/ui/separator.tsx": {
+    "mtime": 1796620562.009603,
+    "seen": 1796622489.8225925,
+    "ast_hash": "8e3cbb83ec08f12f8af908de476864f6",
+    "semantic_hash": ""
+  },
+  "ui/components/ui/skeleton.tsx": {
+    "mtime": 1796662085.070257,
+    "seen": 1796703436.0096567,
+    "ast_hash": "8d27d08c567cb1eb2232ec1a33719ccb",
+    "semantic_hash": ""
+  },
+  "ui/components/ui/sonner.tsx": {
+    "mtime": 1796662171.0752764,
+    "seen": 1796703436.0096579,
+    "ast_hash": "f297c51672d172780b707b1281c5d0e7",
+    "semantic_hash": ""
+  },
+  "ui/eslint.config.mjs": {
+    "mtime": 1796619738.956907,
+    "seen": 1796622489.8225956,
+    "ast_hash": "dfa1f5f6a7037bf39dc510f30b180002",
+    "semantic_hash": ""
+  },
+  "ui/hooks/use-jobs.ts": {
+    "mtime": 1796645360.0499616,
+    "seen": 1796646213.8802912,
+    "ast_hash": "1063a91fb984a73667fcbbf5cfd13f7d",
+    "semantic_hash": ""
+  },
+  "ui/lib/api.ts": {
+    "mtime": 1796641606.5933447,
+    "seen": 1796645259.276118,
+    "ast_hash": "dc85ae4328e9b26acdfd65afc247eccd",
+    "semantic_hash": ""
+  },
+  "ui/lib/steps.test.ts": {
+    "mtime": 1796648883.921703,
+    "seen": 1796658467.3024592,
+    "ast_hash": "8364439ca8e3328ed3905d46fd74e72a",
+    "semantic_hash": ""
+  },
+  "ui/lib/steps.ts": {
+    "mtime": 1796648807.5151627,
+    "seen": 1796658467.3024607,
+    "ast_hash": "bb702eec1aab1b5527c66cf88e8ab993",
+    "semantic_hash": ""
+  },
+  "ui/lib/types.ts": {
+    "mtime": 1796619818.3705044,
+    "seen": 1796622489.8226013,
+    "ast_hash": "335cc4e70809cd2eb2c6ff9996a8d807",
+    "semantic_hash": ""
+  },
+  "ui/lib/utils.ts": {
+    "mtime": 1796620535.1687357,
+    "seen": 1796622489.8226025,
+    "ast_hash": "0482d21cfeab8cfcfe44f94927e45afb",
+    "semantic_hash": ""
+  },
+  "ui/next.config.ts": {
+    "mtime": 1796621069.9914677,
+    "seen": 1796622489.8226035,
+    "ast_hash": "59ace8843cd0f04a4328b2189aead87b",
+    "semantic_hash": ""
+  },
+  "ui/package.json": {
+    "mtime": 1796620592.3494756,
+    "seen": 1796622489.8226047,
+    "ast_hash": "20cbab6f7d313e060ea7b04dc1e7ff23",
+    "semantic_hash": ""
+  },
+  "ui/proxy.ts": {
+    "mtime": 1796623094.0163102,
+    "seen": 1796626641.6287746,
+    "ast_hash": "8f03248d68dad7c303ff4bb81e1cfc74",
+    "semantic_hash": ""
+  },
+  "ui/tsconfig.json": {
+    "mtime": 1796620788.515819,
+    "seen": 1796622489.8226068,
+    "ast_hash": "1d54fdca14002b739e09eb02624e4359",
+    "semantic_hash": ""
+  },
+  "design-preview.html": {
+    "mtime": 1796575290.9199507,
+    "seen": 1796622489.8226225,
+    "ast_hash": "93fd9a842720834149e44abc5aff6df3",
+    "semantic_hash": ""
+  },
+  "ui/README.md": {
+    "mtime": 1796619738.9380453,
+    "seen": 1796622489.8226235,
+    "ast_hash": "f15aaa42d5d299d091b1171097ea56ad",
+    "semantic_hash": ""
+  },
+  "ui/public/file.svg": {
+    "mtime": 1796619738.992328,
+    "seen": 1796622489.8226326,
+    "ast_hash": "d09f95206c3fa0bb9bd9fefabfd0ea71",
+    "semantic_hash": ""
+  },
+  "ui/public/globe.svg": {
+    "mtime": 1796619739.0029535,
+    "seen": 1796622489.8226337,
+    "ast_hash": "2aaafa6a49b6563925fe440891e32717",
+    "semantic_hash": ""
+  },
+  "ui/public/next.svg": {
+    "mtime": 1796619739.014626,
+    "seen": 1796622489.822635,
+    "ast_hash": "8e061864f388b47f33a1c3780831193e",
+    "semantic_hash": ""
+  },
+  "ui/public/vercel.svg": {
+    "mtime": 1796619739.0247498,
+    "seen": 1796622489.8226361,
+    "ast_hash": "c0af2f507b369b085b35ef4bbe3bcf1e",
+    "semantic_hash": ""
+  },
+  "ui/public/window.svg": {
+    "mtime": 1796619739.0355296,
+    "seen": 1796622489.8226373,
+    "ast_hash": "a2760511c65806022ad20adf74370ff3",
+    "semantic_hash": ""
+  },
+  ".claude/skills/shadcn/agents/openai.yml": {
+    "mtime": 1796625620.2992952,
+    "seen": 1796626641.6285026,
+    "ast_hash": "a93201a1b378a868c0795edbf1ae751c",
+    "semantic_hash": ""
+  },
+  ".claude/skills/shadcn/assets/showcase/color-pair.tsx": {
+    "mtime": 1796625620.3008082,
+    "seen": 1796626641.6285048,
+    "ast_hash": "deea9209282815e9639465ac4ff41a5e",
+    "semantic_hash": ""
+  },
+  ".claude/skills/shadcn/assets/showcase/preview-states.css": {
+    "mtime": 1796625620.3008082,
+    "seen": 1796626641.6285064,
+    "ast_hash": "ba34ba5b4b3752d37fb47cd4caa0449d",
+    "semantic_hash": ""
+  },
+  ".claude/skills/shadcn/assets/showcase/state-matrix.tsx": {
+    "mtime": 1796625620.3008082,
+    "seen": 1796626641.6285074,
+    "ast_hash": "2a2bb1b70c07b3f2df8f4b8df2f47a62",
+    "semantic_hash": ""
+  },
+  ".claude/skills/shadcn/evals/evals.json": {
+    "mtime": 1796625620.3023174,
+    "seen": 1796626641.6285086,
+    "ast_hash": "bfa32f56e8017e968895fe0880349b61",
+    "semantic_hash": ""
+  },
+  ".claude/skills/shadcn/scripts/showcase-coverage.mjs": {
+    "mtime": 1796625620.3068721,
+    "seen": 1796626641.62851,
+    "ast_hash": "2cbb4e479b376730348e82fea973d9bf",
+    "semantic_hash": ""
+  },
+  ".playwright-mcp/page-2026-12-07T05-56-12-780Z.yml": {
+    "mtime": 1796622972.7832055,
+    "seen": 1796626641.628655,
+    "ast_hash": "22be16ef86e99eaad496339f7299b3c5",
+    "semantic_hash": ""
+  },
+  ".playwright-mcp/page-2026-12-07T05-58-32-597Z.yml": {
+    "mtime": 1796623112.5983784,
+    "seen": 1796626641.6286564,
+    "ast_hash": "b351fe123a704787c82f94115e368e0b",
+    "semantic_hash": ""
+  },
+  ".playwright-mcp/page-2026-12-07T05-59-43-174Z.yml": {
+    "mtime": 1796623183.176752,
+    "seen": 1796626641.6286578,
+    "ast_hash": "edbb15317cf95a555fae2077dab09b33",
+    "semantic_hash": ""
+  },
+  ".playwright-mcp/page-2026-12-07T06-01-07-068Z.yml": {
+    "mtime": 1796623267.0694766,
+    "seen": 1796626641.628659,
+    "ast_hash": "b7f63b518df422937fb5b2b1fbe9f011",
+    "semantic_hash": ""
+  },
+  ".playwright-mcp/page-2026-12-07T06-01-40-064Z.yml": {
+    "mtime": 1796623300.0667696,
+    "seen": 1796626641.6286602,
+    "ast_hash": "2734c94adfd9f949d594c41e5ef742e1",
+    "semantic_hash": ""
+  },
+  ".playwright-mcp/page-2026-12-07T06-02-37-251Z.yml": {
+    "mtime": 1796623357.253611,
+    "seen": 1796626641.6286614,
+    "ast_hash": "9c640455546793219349347a1b0d408d",
+    "semantic_hash": ""
+  },
+  ".playwright-mcp/page-2026-12-07T06-03-53-453Z.yml": {
+    "mtime": 1796623433.4554887,
+    "seen": 1796626641.6286626,
+    "ast_hash": "89782b5ce30430d7f5da18656253ba80",
+    "semantic_hash": ""
+  },
+  ".playwright-mcp/page-2026-12-07T06-04-43-425Z.yml": {
+    "mtime": 1796623483.428386,
+    "seen": 1796626641.6286638,
+    "ast_hash": "1fd0401f9a40dc3f594453bff35d8e40",
+    "semantic_hash": ""
+  },
+  ".playwright-mcp/page-2026-12-07T06-05-48-654Z.yml": {
+    "mtime": 1796623548.6564353,
+    "seen": 1796626641.628665,
+    "ast_hash": "d4b4fe1cef59a66f921a57039c7eec2b",
+    "semantic_hash": ""
+  },
+  ".playwright-mcp/page-2026-12-07T06-16-28-053Z.yml": {
+    "mtime": 1796624188.0568986,
+    "seen": 1796626641.6286662,
+    "ast_hash": "c4d4845147715b1971a3d0a3adb01c49",
+    "semantic_hash": ""
+  },
+  ".playwright-mcp/page-2026-12-07T06-17-34-202Z.yml": {
+    "mtime": 1796624254.2039626,
+    "seen": 1796626641.6286674,
+    "ast_hash": "cbdf36ca89e668051f0c2d8acb772ca7",
+    "semantic_hash": ""
+  },
+  ".playwright-mcp/page-2026-12-07T06-25-45-083Z.yml": {
+    "mtime": 1796624745.0848942,
+    "seen": 1796626641.6286683,
+    "ast_hash": "d8708ad173e52941cea524d52eb07b4f",
+    "semantic_hash": ""
+  },
+  ".playwright-mcp/page-2026-12-07T06-26-09-888Z.yml": {
+    "mtime": 1796624769.8905444,
+    "seen": 1796626641.6286697,
+    "ast_hash": "22a6e349f990852593ea29dc7df6ff95",
+    "semantic_hash": ""
+  },
+  "ui/components/dashboard/form-fields.tsx": {
+    "mtime": 1796704039.0226376,
+    "seen": 1796709312.4771621,
+    "ast_hash": "c122fe782583afef3f22b667d9cdac27",
+    "semantic_hash": ""
+  },
+  "ui/components/dashboard/stat-tiles.tsx": {
+    "mtime": 1796704886.0968728,
+    "seen": 1796709312.4771647,
+    "ast_hash": "099f80770951ed3f4befcc30a718cb98",
+    "semantic_hash": ""
+  },
+  ".claude/skills/migrate-radix-to-base/SKILL.md": {
+    "mtime": 1796625620.2947624,
+    "seen": 1796626641.6287835,
+    "ast_hash": "eba9320f617aa04a297304210abda5fd",
+    "semantic_hash": ""
+  },
+  ".claude/skills/migrate-radix-to-base/class-mapping.md": {
+    "mtime": 1796625620.2947624,
+    "seen": 1796626641.6287847,
+    "ast_hash": "fd06b33a824e6e33b333c83730bc55c9",
+    "semantic_hash": ""
+  },
+  ".claude/skills/migrate-radix-to-base/consumer-props.md": {
+    "mtime": 1796625620.2947624,
+    "seen": 1796626641.6287858,
+    "ast_hash": "f501f3041be77d6a0371c7c24d4cece6",
+    "semantic_hash": ""
+  },
+  ".claude/skills/migrate-radix-to-base/disclosure.md": {
+    "mtime": 1796625620.296274,
+    "seen": 1796626641.6287873,
+    "ast_hash": "15692f74fd690d68ac7db89f6674cafc",
+    "semantic_hash": ""
+  },
+  ".claude/skills/migrate-radix-to-base/display-misc.md": {
+    "mtime": 1796625620.296274,
+    "seen": 1796626641.6287885,
+    "ast_hash": "236493d22b0740bc53bda217d24f79f2",
+    "semantic_hash": ""
+  },
+  ".claude/skills/migrate-radix-to-base/form-controls.md": {
+    "mtime": 1796625620.296274,
+    "seen": 1796626641.6287894,
+    "ast_hash": "d46b192223d4dfe9904303de3dda2951",
+    "semantic_hash": ""
+  },
+  ".claude/skills/migrate-radix-to-base/menus.md": {
+    "mtime": 1796625620.296274,
+    "seen": 1796626641.6287909,
+    "ast_hash": "ca6976c6abb7c3220427508a61719c21",
+    "semantic_hash": ""
+  },
+  ".claude/skills/migrate-radix-to-base/overlays.md": {
+    "mtime": 1796625620.2977853,
+    "seen": 1796626641.6287918,
+    "ast_hash": "9c21ba46b86ec30c38ab99579d4b67d6",
+    "semantic_hash": ""
+  },
+  ".claude/skills/migrate-radix-to-base/universal-patterns.md": {
+    "mtime": 1796625620.2977853,
+    "seen": 1796626641.628793,
+    "ast_hash": "2d648fe43669e4bbe4cbcbb90adce50f",
+    "semantic_hash": ""
+  },
+  ".claude/skills/migrate-radix-to-base/wrapper-shapes.md": {
+    "mtime": 1796625620.2977853,
+    "seen": 1796626641.6287942,
+    "ast_hash": "28b9d934754b2e85900e493c4206969c",
+    "semantic_hash": ""
+  },
+  ".claude/skills/shadcn/SKILL.md": {
+    "mtime": 1796625620.2977853,
+    "seen": 1796626641.6287954,
+    "ast_hash": "e9d3053a3a11956b44c0a0f988269e65",
+    "semantic_hash": ""
+  },
+  ".claude/skills/shadcn/cli.md": {
+    "mtime": 1796625620.3008082,
+    "seen": 1796626641.6287968,
+    "ast_hash": "26fa8b9018f9ca6b81ef996a12de7318",
+    "semantic_hash": ""
+  },
+  ".claude/skills/shadcn/customization.md": {
+    "mtime": 1796625620.3008082,
+    "seen": 1796626641.628798,
+    "ast_hash": "f012ac15403e90fec2533ec7fc6638a6",
+    "semantic_hash": ""
+  },
+  ".claude/skills/shadcn/design-system-page.md": {
+    "mtime": 1796625620.3023174,
+    "seen": 1796626641.6287992,
+    "ast_hash": "08e7dea8cfb14593d18e3db5ca57b266",
+    "semantic_hash": ""
+  },
+  ".claude/skills/shadcn/design-system.md": {
+    "mtime": 1796625620.3023174,
+    "seen": 1796626641.6288006,
+    "ast_hash": "c4211b56a9caf7801d17dafe5e509858",
+    "semantic_hash": ""
+  },
+  ".claude/skills/shadcn/mcp.md": {
+    "mtime": 1796625620.3038273,
+    "seen": 1796626641.6288018,
+    "ast_hash": "aa876f97643326a64e99b86d5ac41bc5",
+    "semantic_hash": ""
+  },
+  ".claude/skills/shadcn/registry.md": {
+    "mtime": 1796625620.3038273,
+    "seen": 1796626641.628803,
+    "ast_hash": "f7e28f2e510e8ec5847619641ddfeea4",
+    "semantic_hash": ""
+  },
+  ".claude/skills/shadcn/rules/base-vs-radix.md": {
+    "mtime": 1796625620.3038273,
+    "seen": 1796626641.6288047,
+    "ast_hash": "dfe6637d118070845aa7e999721fe85a",
+    "semantic_hash": ""
+  },
+  ".claude/skills/shadcn/rules/chat.md": {
+    "mtime": 1796625620.3053596,
+    "seen": 1796626641.6288059,
+    "ast_hash": "650b1871f8aea9e8f9ce486ba97e7bf5",
+    "semantic_hash": ""
+  },
+  ".claude/skills/shadcn/rules/composition.md": {
+    "mtime": 1796625620.3053596,
+    "seen": 1796626641.6288068,
+    "ast_hash": "30fc02ac635825bf66d6b21980a132cf",
+    "semantic_hash": ""
+  },
+  ".claude/skills/shadcn/rules/forms.md": {
+    "mtime": 1796625620.3053596,
+    "seen": 1796626641.6288083,
+    "ast_hash": "41155ed5a844952613e717a5add76606",
+    "semantic_hash": ""
+  },
+  ".claude/skills/shadcn/rules/icons.md": {
+    "mtime": 1796625620.3053596,
+    "seen": 1796626641.6288095,
+    "ast_hash": "56b5a01599f8c03c90f248c5e5e01f67",
+    "semantic_hash": ""
+  },
+  ".claude/skills/shadcn/rules/styling.md": {
+    "mtime": 1796625620.3053596,
+    "seen": 1796626641.6288104,
+    "ast_hash": "3eaa3bb2a07262feabbea63b33fd0f67",
+    "semantic_hash": ""
+  },
+  ".claude/skills/shadcn/rules/ui-sdk.md": {
+    "mtime": 1796625620.3068721,
+    "seen": 1796626641.6288118,
+    "ast_hash": "a6ff9ea9b8b93c24792dc717584cd0d6",
+    "semantic_hash": ""
+  },
+  ".claude/skills/shadcn/assets/shadcn-small.png": {
+    "mtime": 1796625620.2992952,
+    "seen": 1796626641.6288297,
+    "ast_hash": "72349c6b7f303e6be598a2196391291b",
+    "semantic_hash": ""
+  },
+  ".claude/skills/shadcn/assets/shadcn.png": {
+    "mtime": 1796625620.2992952,
+    "seen": 1796626641.6288307,
+    "ast_hash": "cb56bf002d36bb860c3d320a23bd871a",
+    "semantic_hash": ""
+  },
+  "hookclip-dashboard-2.png": {
+    "mtime": 1796623189.4083033,
+    "seen": 1796626641.6288357,
+    "ast_hash": "f88701c79485a360fcd445ed5065cc97",
+    "semantic_hash": ""
+  },
+  "hookclip-dashboard.png": {
+    "mtime": 1796623135.1270986,
+    "seen": 1796626641.6288369,
+    "ast_hash": "f88701c79485a360fcd445ed5065cc97",
+    "semantic_hash": ""
+  },
+  "hookclip-landing.png": {
+    "mtime": 1796622980.7040403,
+    "seen": 1796626641.628838,
+    "ast_hash": "c8992833dab14613af2d3ee512d69268",
+    "semantic_hash": ""
+  },
+  "hookclip-signin-mobile.png": {
+    "mtime": 1796623440.3812108,
+    "seen": 1796626641.6288395,
+    "ast_hash": "384ed87bda2752093c6e6e64127cfc36",
+    "semantic_hash": ""
+  },
+  "hookclip-signin.png": {
+    "mtime": 1796623379.9160106,
+    "seen": 1796626641.6288407,
+    "ast_hash": "f7322878a9b482f7783d1c2eef4c8eec",
+    "semantic_hash": ""
+  },
+  "light-mode.png": {
+    "mtime": 1796623578.36194,
+    "seen": 1796626641.6288416,
+    "ast_hash": "818fdb71d5c122d717e5c4c8371635c2",
+    "semantic_hash": ""
+  },
+  "mobile-landing.png": {
+    "mtime": 1796623500.5737596,
+    "seen": 1796626641.628843,
+    "ast_hash": "8f9550faa07e231581ce5c7e36051cb3",
+    "semantic_hash": ""
+  },
+  "test/worker.test.ts": {
+    "mtime": 1796627523.9488604,
+    "seen": 1796627692.6348572,
+    "ast_hash": "461290c0b2113cae732ae297ba4a056b",
+    "semantic_hash": ""
+  },
+  "ui/app/privacy/page.tsx": {
+    "mtime": 1796662358.1421044,
+    "seen": 1796703436.0095944,
+    "ast_hash": "6616b89480daa2ff15235ccf47c20d01",
+    "semantic_hash": ""
+  },
+  "ui/app/terms/page.tsx": {
+    "mtime": 1796662358.172212,
+    "seen": 1796703436.0096009,
+    "ast_hash": "68259b51ea2862dfe7298bea870fad7f",
+    "semantic_hash": ""
+  },
+  "ui/app/user-profile/page.tsx": {
+    "mtime": 1796641453.5105991,
+    "seen": 1796645259.2760546,
+    "ast_hash": "af06af348269f8172b02d13ec5d4b758",
+    "semantic_hash": ""
+  },
+  "ui/components/site/footer.tsx": {
+    "mtime": 1796662263.3158848,
+    "seen": 1796703436.0096223,
+    "ast_hash": "fabe67c33af6ad1da69862a7748de042",
+    "semantic_hash": ""
+  },
+  "ui/PLAN.md": {
+    "mtime": 1796701918.1291714,
+    "seen": 1796703436.0097268,
+    "ast_hash": "e28d8e71316dd895a27c30b24dc753a4",
+    "semantic_hash": ""
+  },
+  "ui/public/HOOKCLIP.png": {
+    "mtime": 1796638344.1193852,
+    "seen": 1796639061.391667,
+    "ast_hash": "1f4626419e88efe013ff89e3822b5330",
+    "semantic_hash": ""
+  },
+  "ui/app/pricing/page.tsx": {
+    "mtime": 1796662374.97002,
+    "seen": 1796703436.009593,
+    "ast_hash": "dd128b4909fb09a615bbaec6f43c8460",
+    "semantic_hash": ""
+  },
+  "ui/components/clips/clip-card.tsx": {
+    "mtime": 1796662092.127072,
+    "seen": 1796703436.0096054,
+    "ast_hash": "023e6d49f64a57640efb20ce338521e8",
+    "semantic_hash": ""
+  },
+  "ui/components/clips/clip-player.tsx": {
+    "mtime": 1796662092.2401278,
+    "seen": 1796703436.0096066,
+    "ast_hash": "531e4211d846fe1ada9e49105f5021c8",
+    "semantic_hash": ""
+  },
+  "ui/components/clips/clips-tab.tsx": {
+    "mtime": 1796705248.6052785,
+    "seen": 1796709312.4771574,
+    "ast_hash": "62a5c6dffc31bc13a6ac3aead89b1006",
+    "semantic_hash": ""
+  },
+  "ui/components/dashboard/option-grid.tsx": {
+    "mtime": 1796698937.2608602,
+    "seen": 1796703436.0096138,
+    "ast_hash": "49cc8554d5da1b8053dc84b3cbfc2993",
+    "semantic_hash": ""
+  },
+  "ui/components/dashboard/subtitle-styles.tsx": {
+    "mtime": 1796698937.6802542,
+    "seen": 1796703436.0096164,
+    "ast_hash": "db54647cc96e4e0e6255bc1f7f8cab12",
+    "semantic_hash": ""
+  },
+  "ui/components/site/copyright-year.tsx": {
+    "mtime": 1796639233.484697,
+    "seen": 1796645259.2760704,
+    "ast_hash": "816d7bba459a47ec3e0aa25e37b3682c",
+    "semantic_hash": ""
+  },
+  "ui/components/ui/glare-hover.tsx": {
+    "mtime": 1796662150.8442998,
+    "seen": 1796703436.0096393,
+    "ast_hash": "0ec89a5c712cf21b285501f79a4dd4ba",
+    "semantic_hash": ""
+  },
+  "ui/components/ui/magic-card.tsx": {
+    "mtime": 1796662131.0412061,
+    "seen": 1796703436.0096445,
+    "ast_hash": "03f71015b99c30d68a7b666cda15f995",
+    "semantic_hash": ""
+  },
+  "ui/components/ui/panel-icon.tsx": {
+    "mtime": 1796662162.8806903,
+    "seen": 1796703436.0096486,
+    "ast_hash": "c8ba8fa9b72fd9f1ff3308038db9815c",
+    "semantic_hash": ""
+  },
+  "ui/components/ui/shine-border.tsx": {
+    "mtime": 1796662131.1024463,
+    "seen": 1796703436.0096552,
+    "ast_hash": "3f3b519ccfb58028a0a493d551f94fb0",
+    "semantic_hash": ""
+  },
+  "ui/components/clips/job-card.tsx": {
+    "mtime": 1796705330.8624837,
+    "seen": 1796709312.4771593,
+    "ast_hash": "be1259950d7ccd49cb483f4dca0b5e11",
+    "semantic_hash": ""
+  },
+  "ui/components/clips/renders-feed.tsx": {
+    "mtime": 1796662330.2237966,
+    "seen": 1796703436.009611,
+    "ast_hash": "194636c867938d5a81a3c80e6e0b3c69",
+    "semantic_hash": ""
+  },
+  "src/worker/transcribe.py": {
+    "mtime": 1796709092.9498367,
+    "seen": 1796709312.4771037,
+    "ast_hash": "58757d7976d0098a1881d9f57756c459",
+    "semantic_hash": ""
+  },
+  "ui/components/site/app-background.tsx": {
+    "mtime": 1796662263.2757833,
+    "seen": 1796703436.0096176,
+    "ast_hash": "da4cdb5be9bc884d8d576bcca63fdf69",
+    "semantic_hash": ""
+  },
+  "ui/components/ui/interactive-grid-pattern.tsx": {
+    "mtime": 1796662150.6962073,
+    "seen": 1796703436.009642,
+    "ast_hash": "f8f44fda3ff8f9a564290e96b10fdf0d",
+    "semantic_hash": ""
+  },
+  "ui/AGENTS.md": {
+    "mtime": 1796648247.7592497,
+    "seen": 1796648623.7217321,
+    "ast_hash": "52c86b72e163b3f31eb1ecba5472250d",
+    "semantic_hash": ""
+  },
+  "joblist.cjs": {
+    "mtime": 1796656440.7600968,
+    "seen": 1796658467.3023195,
+    "ast_hash": "f67c1159736e41f9d251679fa19cdc24",
+    "semantic_hash": ""
+  },
+  "jobstat.cjs": {
+    "mtime": 1796654491.458842,
+    "seen": 1796658467.302322,
+    "ast_hash": "8199ca92206bba95e7748221d0a86360",
+    "semantic_hash": ""
+  },
+  ".playwright-mcp/page-2026-12-08T03-59-44-132Z.yml": {
+    "mtime": 1796702384.1346993,
+    "seen": 1796703436.0095296,
+    "ast_hash": "473041d477e6fa387b346bed274ca854",
+    "semantic_hash": ""
+  },
+  "tools/fetchworker.cjs": {
+    "mtime": 1796660439.966805,
+    "seen": 1796703436.009575,
+    "ast_hash": "7ae9d285b89f694f0e06c5de3a7d3b68",
+    "semantic_hash": ""
+  },
+  "tools/gpuprobe.cjs": {
+    "mtime": 1796660439.5040033,
+    "seen": 1796703436.009576,
+    "ast_hash": "f218f4643a6ee9dff10ac0527d53952d",
+    "semantic_hash": ""
+  },
+  "tools/requeue.cjs": {
+    "mtime": 1796660439.4010034,
+    "seen": 1796703436.0095775,
+    "ast_hash": "72a4545edb9dfcbf26a4d84f4e554cb5",
+    "semantic_hash": ""
+  },
+  "tools/statusjob.cjs": {
+    "mtime": 1796660439.7292922,
+    "seen": 1796703436.0095804,
+    "ast_hash": "632bf0a578e087ff04af4c901c1637a8",
+    "semantic_hash": ""
+  },
+  "tools/waitgpu.sh": {
+    "mtime": 1796660440.1566696,
+    "seen": 1796703436.0095844,
+    "ast_hash": "f13c90f85983025f825804c44c708a56",
+    "semantic_hash": ""
+  },
+  "tools/waitjob.sh": {
+    "mtime": 1796660944.5193708,
+    "seen": 1796703436.0095856,
+    "ast_hash": "5a48f2fa4569bac65b943eb07543653c",
+    "semantic_hash": ""
+  },
+  "dash-after.png": {
+    "mtime": 1796702430.6042738,
+    "seen": 1796703436.009739,
+    "ast_hash": "662f24798b7347b60c02c36feb245ea4",
+    "semantic_hash": ""
+  },
+  "package-lock.json": {
+    "mtime": 1796458544.4866695,
+    "seen": 1796462867.265465,
+    "ast_hash": "95131fefb2187ab9c1814026cb48bf5f",
+    "semantic_hash": ""
+  },
+  "ui/package-lock.json": {
+    "mtime": 1796620592.5163162,
+    "seen": 1796622489.8226402,
+    "ast_hash": "ee21ea34ac4397da8c15e61cddc82fa3",
+    "semantic_hash": ""
+  }
+}

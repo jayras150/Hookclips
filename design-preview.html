@@ -1,0 +1,859 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8"/>
+<title>HookClip — Pratinjau Desain</title>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<style>
+/* === 01 TOKENS === */
+:root{
+--bg:#0F172A;--panel:#192134;--panel-2:#1E2A42;--line:rgba(255,255,255,.08);--line-strong:rgba(255,255,255,.14);
+--text:#F8FAFC;--muted:#94A3B8;--primary:#EC4899;--on-primary:#14060D;--secondary:#DB2777;--accent:#2563EB;
+--ring:#EC4899;--ok:#22C55E;--warn:#F59E0B;--bad:#EF4444;
+--gutter:clamp(16px,3.5vw,32px);--topbar-h:68px;
+--ease:cubic-bezier(.22,.61,.36,1);
+--font:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+--font-mono:ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,monospace;
+--radius-sm:8px;--radius:10px;--radius-md:12px;--radius-lg:16px;--radius-xl:20px;--radius-full:999px;
+--shadow-sm:0 1px 2px rgba(0,0,0,.42);--shadow-md:0 4px 6px -1px rgba(0,0,0,.42),0 2px 4px -2px rgba(0,0,0,.42);
+--shadow-lg:0 10px 15px -3px rgba(0,0,0,.42),0 4px 6px -4px rgba(0,0,0,.42);
+--shadow-pink:0 0 22px rgba(236,72,153,.32);--shadow-glow:0 0 28px rgba(236,72,153,.26);
+}
+/* === 02 RESET === */
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{color-scheme:dark;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;text-rendering:optimizeLegibility}
+body{font:15px/1.55 var(--font);color:var(--text);min-height:100vh;background-attachment:fixed;
+background:
+radial-gradient(140% 140% at 12% -10%,color-mix(in srgb,var(--primary) 18%,transparent) 0%,transparent 50%),
+radial-gradient(120% 120% at 88% -6%,color-mix(in srgb,var(--accent) 19%,transparent) 0%,transparent 50%),
+linear-gradient(180deg,#0F172A 0%,#0B1220 52%,#0F172A 100%)}
+@media(prefers-reduced-motion:reduce){*{-webkit-animation:none!important;animation:none!important;-webkit-transition:none!important;transition:none!important}}
+[hidden]{display:none!important}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.icon{display:inline-block;width:1em;height:1em;vertical-align:middle;fill:currentColor}
+::selection{background:color-mix(in srgb,var(--primary) 35%,transparent);color:#fff}
+:focus-visible{outline:2px solid var(--ring);outline-offset:2px;border-radius:6px}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+a{color:inherit}
+input,select,textarea{font:inherit;color:inherit}
+/* === 03 LAYOUT === */
+.gate{min-height:100vh;display:grid;place-items:center;padding:32px 20px}
+.gate-card{width:100%;max-width:420px;padding:32px 28px;border-radius:20px;text-align:center;border:1px solid var(--line);box-shadow:var(--shadow-lg),var(--shadow-glow);
+background:linear-gradient(180deg,color-mix(in srgb,var(--panel) 92%,transparent),color-mix(in srgb,var(--panel-2) 88%,transparent))}
+.gate-card .brand-mark{margin:0 auto 18px}
+.gate-card h1{font-size:clamp(26px,5.2vw,34px);font-weight:700;letter-spacing:-.025em;line-height:1.15}
+.gate-sub{margin:10px auto 22px;max-width:34ch;font-size:14px;color:var(--muted)}
+.gate-note{margin-top:16px;padding:10px 12px;border-radius:10px;font-size:13px;text-align:left;background:color-mix(in srgb,var(--bad) 12%,transparent);border:1px solid color-mix(in srgb,var(--bad) 35%,transparent);color:color-mix(in srgb,var(--bad) 85%,#fff)}
+.shell{max-width:1120px;margin:0 auto;padding:0 var(--gutter) clamp(40px,6vw,80px)}
+.topbar{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:var(--topbar-h);padding:10px 0;margin-bottom:24px;border-bottom:1px solid var(--line);backdrop-filter:blur(16px) saturate(140%);background:color-mix(in srgb,var(--bg) 82%,transparent)}
+.brand{display:flex;align-items:center;gap:12px;min-width:0}
+.brand-mark{width:36px;height:36px;flex:0 0 36px;border-radius:10px;display:grid;place-items:center;color:#fff;background:linear-gradient(135deg,var(--primary),var(--secondary));box-shadow:var(--shadow-pink),inset 0 0 0 1px rgba(255,255,255,.25)}
+.brand-text{display:flex;flex-direction:column;gap:2px;min-width:0}
+.brand-name{font-size:17px;font-weight:700;letter-spacing:-.01em;line-height:1.1}
+.brand-tag{width:max-content;padding:2px 8px;border-radius:999px;font-size:10px;font-weight:600;text-transform:uppercase;letter-spacing:.12em;color:color-mix(in srgb,var(--primary) 80%,#fff);background:color-mix(in srgb,var(--primary) 14%,transparent);border:1px solid color-mix(in srgb,var(--primary) 30%,transparent)}
+.topbar-right{display:flex;align-items:center;gap:10px;min-width:0}
+.who{max-width:220px;font-size:13px;color:var(--muted);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.layout{display:grid;grid-template-columns:1fr;gap:24px;align-items:start}
+@media(min-width:1024px){.layout{grid-template-columns:minmax(0,1.45fr) minmax(0,1fr)}}
+.col-side{position:sticky;top:calc(var(--topbar-h) + 24px)}
+@media(max-width:900px){.who{max-width:180px}}
+@media(max-width:720px){.brand-tag{display:none}.who{max-width:42vw}}
+@media(max-width:560px){.actions .btn{width:100%}.job{padding:13px 14px 16px 16px}}
+@media(max-width:400px){.who{max-width:64px}.gate{padding:26px 20px}}/* === 04 CARDS === */
+.card{padding:clamp(18px,3vw,24px);border-radius:var(--radius-lg);border:1px solid var(--line);box-shadow:var(--shadow-md);
+background:linear-gradient(180deg,color-mix(in srgb,var(--panel) 94%,transparent),color-mix(in srgb,var(--panel-2) 90%,transparent))}
+.card-head{display:flex;gap:12px;align-items:flex-start;padding-bottom:14px;margin-bottom:16px;border-bottom:1px solid var(--line)}
+.step-chip{width:28px;height:28px;flex:0 0 28px;border-radius:50%;display:grid;place-items:center;font-size:12.5px;font-weight:700;color:color-mix(in srgb,var(--primary) 85%,#fff);background:color-mix(in srgb,var(--primary) 16%,transparent);border:1px solid color-mix(in srgb,var(--primary) 32%,transparent)}
+.card-title{font-size:16.5px;font-weight:600;letter-spacing:-.01em;line-height:1.25}
+.card-sub{margin-top:2px;font-size:13px;color:var(--muted)}
+.card-body{display:flex;flex-direction:column;gap:16px}
+/* === 05 FIELDS === */
+.row{display:flex;flex-wrap:wrap;gap:14px 16px}
+.field{display:flex;flex:1 1 200px;flex-direction:column;gap:7px;min-width:0}
+.field--grow{flex:2 1 300px}
+.field-label{font-size:11.5px;font-weight:600;text-transform:uppercase;letter-spacing:.055em;color:var(--muted)}
+.hint{font-size:13px;color:var(--muted)}
+.control{min-height:44px;width:100%;padding:10px 14px;border-radius:var(--radius);border:1px solid var(--line-strong);font-size:14px;
+background:linear-gradient(180deg,color-mix(in srgb,var(--panel-2) 92%,transparent),color-mix(in srgb,var(--panel) 92%,transparent));
+transition:border-color .18s var(--ease),box-shadow .18s var(--ease)}
+.control:hover{border-color:color-mix(in srgb,var(--text) 28%,transparent)}
+.control:focus-visible{outline:2px solid var(--ring);outline-offset:2px;border-color:var(--ring)}
+select.control{appearance:none;-webkit-appearance:none;padding-right:38px;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%2394A3B8' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 14px center}
+input.control::placeholder{color:color-mix(in srgb,var(--muted) 70%,transparent)}
+input[type=number].control{font-variant-numeric:tabular-nums}
+.file-control{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;min-height:92px;padding:14px;text-align:center;cursor:pointer;border:1.5px dashed color-mix(in srgb,var(--text) 22%,transparent);border-radius:var(--radius-md);background:color-mix(in srgb,var(--panel-2) 40%,transparent);transition:border-color .18s var(--ease),background .18s var(--ease)}
+.file-control:hover{border-color:color-mix(in srgb,var(--primary) 55%,transparent);background:color-mix(in srgb,var(--primary) 6%,transparent)}
+.file-control .icon{color:color-mix(in srgb,var(--primary) 80%,#fff)}
+.file-control span{font-size:14px;font-weight:600}
+.file-control small{font-size:12px;color:var(--muted)}
+.file-control::file-selector-button{margin-right:12px;padding:8px 14px;border-radius:999px;font:inherit;font-size:13px;font-weight:600;cursor:pointer;border:1px solid color-mix(in srgb,var(--primary) 40%,transparent);background:color-mix(in srgb,var(--primary) 14%,transparent);color:color-mix(in srgb,var(--primary) 85%,#fff)}
+/* === 06 BUTTONS === */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:10px 18px;border-radius:var(--radius);font-size:14px;font-weight:600;line-height:1.2;border:1px solid var(--line-strong);
+background:linear-gradient(180deg,color-mix(in srgb,var(--panel-2) 96%,transparent),color-mix(in srgb,var(--panel) 96%,transparent));color:var(--text);
+transition:transform .18s var(--ease),box-shadow .18s var(--ease),border-color .18s var(--ease),background .18s var(--ease)}
+@media(hover:hover){.btn:hover{transform:translateY(-1px);border-color:color-mix(in srgb,var(--text) 30%,transparent)}}
+.btn:active{transform:translateY(0)}
+.btn-primary{background:linear-gradient(135deg,var(--primary),var(--secondary));border-color:transparent;color:var(--on-primary);box-shadow:var(--shadow-pink)}
+@media(hover:hover){.btn-primary:hover{box-shadow:0 0 30px rgba(236,72,153,.45)}}
+.btn-ghost{background:transparent;border-color:transparent;color:var(--muted)}
+@media(hover:hover){.btn-ghost:hover{background:color-mix(in srgb,var(--text) 8%,transparent);color:var(--text)}}
+.btn-sm{min-height:36px;padding:6px 12px;font-size:12px;border-radius:8px}
+.btn-block{width:100%}
+.btn.is-busy{pointer-events:none;opacity:.85}
+.btn.is-busy::before{content:"";width:14px;height:14px;border-radius:50%;border:2px solid currentColor;border-right-color:transparent;animation:hc-spin .7s linear infinite}
+@keyframes hc-spin{to{transform:rotate(360deg)}}
+.actions{display:flex;flex-wrap:wrap;gap:10px}
+/* === 07 STATUS NOTES === */
+.status-note{display:flex;align-items:flex-start;gap:8px;margin:0;padding:10px 12px;border-radius:10px;font-size:13px;line-height:1.45}
+.status-note::before{content:"";width:8px;height:8px;flex:0 0 8px;margin-top:6px;border-radius:50%}
+.status-note[data-state=pending]{background:color-mix(in srgb,var(--accent) 12%,transparent);border:1px solid color-mix(in srgb,var(--accent) 32%,transparent);color:color-mix(in srgb,var(--accent) 85%,#fff)}
+.status-note[data-state=pending]::before{background:var(--accent)}
+.status-note[data-state=ok]{background:color-mix(in srgb,var(--ok) 12%,transparent);border:1px solid color-mix(in srgb,var(--ok) 32%,transparent);color:color-mix(in srgb,var(--ok) 85%,#fff)}
+.status-note[data-state=ok]::before{background:var(--ok)}
+.status-note[data-state=error]{background:color-mix(in srgb,var(--bad) 12%,transparent);border:1px solid color-mix(in srgb,var(--bad) 32%,transparent);color:color-mix(in srgb,var(--bad) 85%,#fff)}
+.status-note[data-state=error]::before{background:var(--bad)}
+.status-note:empty{display:none}/* === 08 JOBS === */
+.jobs-tools{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:10px}
+.jobs-tools .search{flex:1 1 180px}
+.jobs-tools .filter{flex:0 0 160px}
+.jobs-count{margin:0 0 12px;font-size:12.5px;color:var(--muted)}
+.jobs{list-style:none;display:flex;flex-direction:column;gap:12px;margin:0;padding:0}
+.job{position:relative;padding:14px 16px 14px 18px;border-radius:var(--radius-md);border:1px solid var(--line);box-shadow:var(--shadow-sm);
+background:linear-gradient(180deg,color-mix(in srgb,var(--panel) 92%,transparent),color-mix(in srgb,var(--panel-2) 88%,transparent))}
+.job::before{content:"";position:absolute;left:0;top:14px;bottom:14px;width:3px;border-radius:0 3px 3px 0;background:var(--status-color,var(--muted))}
+.job.queued,.job.provisioning{--status-color:var(--warn)}
+.job.running{--status-color:var(--accent);border-color:color-mix(in srgb,var(--accent) 30%,transparent)}
+.job.succeeded{--status-color:var(--ok)}
+.job.failed,.job.canceled{--status-color:var(--bad)}
+.job-head{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.job-id{font-family:var(--font-mono);font-size:12px;padding:2px 8px;border-radius:6px;background:rgba(2,6,23,.38);border:1px solid var(--line);color:color-mix(in srgb,var(--text) 80%,transparent);cursor:pointer}
+.job-id:hover{border-color:color-mix(in srgb,var(--primary) 50%,transparent)}
+.badge{display:inline-flex;align-items:center;gap:6px;padding:4px 10px 4px 8px;border-radius:999px;font-size:12px;font-weight:600;white-space:nowrap;background:color-mix(in srgb,var(--status-color,var(--muted)) 14%,transparent);color:color-mix(in srgb,var(--status-color,var(--muted)) 88%,#fff);border:1px solid color-mix(in srgb,var(--status-color,var(--muted)) 30%,transparent)}
+.badge::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--status-color,var(--muted))}
+.badge.running::before{animation:hc-pulse 1.6s ease-in-out infinite}
+@keyframes hc-pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.35;transform:scale(.8)}}
+.job-meta{margin-top:7px;font-size:13px;color:var(--muted)}
+.job-progress{margin-top:10px;height:5px;border-radius:999px;background:rgba(2,6,23,.55);overflow:hidden;box-shadow:inset 0 1px 2px rgba(0,0,0,.5)}
+.job-progress-bar{height:100%;width:100%;border-radius:999px;background:linear-gradient(90deg,var(--secondary),var(--accent));box-shadow:0 0 10px rgba(236,72,153,.45);transform:scaleX(var(--p,0));transform-origin:left;transition:transform .45s var(--ease)}
+.job-progress-bar.is-indeterminate{width:40%;animation:hc-indeterminate 1.35s var(--ease) infinite}
+@keyframes hc-indeterminate{0%{transform:translateX(-100%)}100%{transform:translateX(250%)}}
+.job-error{margin-top:10px;padding:8px 10px;border-radius:8px;font-size:12.5px;line-height:1.4;background:color-mix(in srgb,var(--bad) 12%,transparent);border:1px solid color-mix(in srgb,var(--bad) 32%,transparent);color:color-mix(in srgb,var(--bad) 88%,#fff)}
+.job-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.job--empty{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;min-height:140px;text-align:center;border:1.5px dashed var(--line-strong);background:transparent}
+.job--empty::before{display:none}
+.empty-title{font-size:14px;font-weight:600}
+.empty-sub{font-size:13px;color:var(--muted);max-width:34ch}
+/* === 09 MODAL === */
+.modal-backdrop{position:fixed;inset:0;z-index:60;display:grid;place-items:center;padding:20px;background:rgba(2,6,23,.72);backdrop-filter:blur(6px)}
+.modal{width:100%;max-width:640px;max-height:min(86vh,760px);display:flex;flex-direction:column;border-radius:var(--radius-lg);border:1px solid var(--line-strong);box-shadow:var(--shadow-lg),var(--shadow-glow);
+background:linear-gradient(180deg,color-mix(in srgb,var(--panel) 97%,transparent),color-mix(in srgb,var(--panel-2) 95%,transparent))}
+.modal-head{display:flex;align-items:flex-start;justify-content:space-between;gap:14px;padding:18px 20px 14px;border-bottom:1px solid var(--line)}
+.modal-head h3{font-size:16px;font-weight:600;letter-spacing:-.01em}
+.modal-sub{margin-top:3px;font-size:12.5px;color:var(--muted);font-family:var(--font-mono)}
+.modal-body{padding:16px 20px;overflow-y:auto;display:flex;flex-direction:column;gap:16px}
+.modal-section-title{font-size:11.5px;font-weight:600;text-transform:uppercase;letter-spacing:.055em;color:var(--muted);margin-bottom:8px}
+.steps{list-style:none;display:flex;flex-direction:column;gap:6px;margin:0;padding:0}
+.steps li{display:flex;align-items:center;gap:9px;font-size:13px;padding:7px 10px;border-radius:8px;background:color-mix(in srgb,var(--panel-2) 55%,transparent);border:1px solid var(--line)}
+.steps li .n{width:18px;height:18px;flex:0 0 18px;border-radius:50%;display:grid;place-items:center;font-size:10.5px;font-weight:700;background:color-mix(in srgb,var(--primary) 18%,transparent);color:color-mix(in srgb,var(--primary) 85%,#fff)}
+.log{margin:0;padding:12px;border-radius:10px;max-height:220px;overflow:auto;font-family:var(--font-mono);font-size:11.5px;line-height:1.65;white-space:pre-wrap;word-break:break-word;color:color-mix(in srgb,var(--text) 82%,transparent);background:rgba(2,6,23,.55);border:1px solid var(--line)}
+.modal-foot{display:flex;flex-wrap:wrap;gap:10px;justify-content:flex-end;padding:14px 20px 18px;border-top:1px solid var(--line)}
+/* === 10 THEME TOGGLE === */
+.theme-label{font-size:12px}
+/* === 11 LIGHT THEME === */
+:root[data-theme=light]{color-scheme:light;
+--bg:#F1F5F9;--panel:#FFFFFF;--panel-2:#F8FAFC;--line:rgba(15,23,42,.10);--line-strong:rgba(15,23,42,.18);
+--text:#0F172A;--muted:#52627A;--on-primary:#14060D;
+--shadow-sm:0 1px 2px rgba(15,23,42,.08);--shadow-md:0 4px 6px -1px rgba(15,23,42,.10),0 2px 4px -2px rgba(15,23,42,.08);
+--shadow-lg:0 10px 15px -3px rgba(15,23,42,.12),0 4px 6px -4px rgba(15,23,42,.08)}
+:root[data-theme=light] body{background:
+radial-gradient(140% 140% at 12% -10%,color-mix(in srgb,var(--primary) 12%,transparent) 0%,transparent 50%),
+radial-gradient(120% 120% at 88% -6%,color-mix(in srgb,var(--accent) 12%,transparent) 0%,transparent 50%),
+linear-gradient(180deg,#F8FAFC 0%,#EEF2F7 52%,#F1F5F9 100%)}
+:root[data-theme=light] .job-id{background:rgba(15,23,42,.05)}
+:root[data-theme=light] .job-progress{background:rgba(15,23,42,.10)}
+:root[data-theme=light] .log{background:rgba(15,23,42,.04)}
+:root[data-theme=light] .modal-backdrop{background:rgba(15,23,42,.42)}
+:root[data-theme=light] .status-note[data-state=pending]{color:color-mix(in srgb,var(--accent) 78%,#000)}
+:root[data-theme=light] .status-note[data-state=ok]{color:color-mix(in srgb,var(--ok) 62%,#000)}
+:root[data-theme=light] .status-note[data-state=error]{color:color-mix(in srgb,var(--bad) 72%,#000)}
+:root[data-theme=light] .badge{color:color-mix(in srgb,var(--status-color,var(--muted)) 62%,#000)}
+:root[data-theme=light] .job-error{color:color-mix(in srgb,var(--bad) 72%,#000)}
+:root[data-theme=light] .gate-note{color:color-mix(in srgb,var(--bad) 72%,#000)}
+:root[data-theme=light] .brand-tag{color:color-mix(in srgb,var(--primary) 62%,#000)}
+:root[data-theme=light] .step-chip{color:color-mix(in srgb,var(--primary) 62%,#000)}
+:root[data-theme=light] .file-control .icon{color:color-mix(in srgb,var(--primary) 70%,#000)}
+:root[data-theme=light] .file-control::file-selector-button{color:color-mix(in srgb,var(--primary) 62%,#000)}
+:root[data-theme=light] .steps li .n{color:color-mix(in srgb,var(--primary) 62%,#000)}
+/* === 12 PRINT === */
+@media print{.topbar,.jobs-tools,.actions,.modal-backdrop{display:none!important}body{background:#fff;color:#000}}
+</style>
+</head>
+<body><div id="gate" class="gate">
+  <div class="gate-card">
+    <div class="brand-mark" aria-hidden="true">
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16v12H4z"/><path d="M4 10h16"/><path d="M12 10v6"/></svg>
+    </div>
+    <h1>HookClip</h1>
+    <p class="gate-sub">Editor video otomatis: potong, reframe, dan ekspor dalam satu alur.</p>
+    <button id="demo-signin" class="btn btn-primary btn-block" type="button">Masuk dengan demo</button>
+    <p class="gate-note" id="gate-note" hidden></p>
+  </div>
+</div>
+
+<div id="app" class="shell" hidden>
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16v12H4z"/><path d="M4 10h16"/><path d="M12 10v6"/></svg>
+      </div>
+      <div class="brand-text">
+        <span class="brand-name">HookClip</span>
+        <span class="brand-tag">Video otomatis</span>
+      </div>
+    </div>
+    <div class="topbar-right">
+      <span class="who" id="who">demo@hookclip.id</span>
+      <button id="theme-toggle" class="btn btn-ghost btn-sm" type="button" aria-label="Ganti tema">
+        <svg class="icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M19.1 4.9l-1.4 1.4M6.3 17.7l-1.4 1.4"/></svg>
+        <span class="theme-label">Terang</span>
+      </button>
+      <button id="signout" class="btn btn-ghost btn-sm" type="button">Keluar</button>
+    </div>
+  </header>
+
+  <main class="layout">
+    <div class="col-main">
+      <section class="card" aria-labelledby="src-title">
+        <div class="card-head">
+          <div class="step-chip" aria-hidden="true">1</div>
+          <div>
+            <h2 class="card-title" id="src-title">Sumber video</h2>
+            <p class="card-sub">Tautan atau berkas yang akan diproses.</p>
+          </div>
+        </div>
+        <div class="card-body">
+          <div class="field">
+            <label class="field-label" for="source-kind">Jenis sumber</label>
+            <select id="source-kind" class="control">
+              <option value="url">Tautan video</option>
+              <option value="upload">Unggah berkas</option>
+            </select>
+          </div>
+          <div id="source-url" class="field">
+            <label class="field-label" for="url-input">Tautan video</label>
+            <input id="url-input" class="control" type="url" inputmode="url" placeholder="https://contoh.com/video.mp4" autocomplete="off"/>
+            <p class="hint">Tempel tautan YouTube, TikTok, atau URL langsung.</p>
+          </div>
+          <div id="source-upload" class="field" hidden>
+            <label class="field-label" for="file-input">Berkas video</label>
+            <label class="file-control" for="file-input">
+              <svg class="icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 16V4M7 9l5-5 5 5"/><path d="M4 16v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg>
+              <span>Pilih berkas video</span>
+              <small>MP4, MOV, atau WebM · maks. 2 GB</small>
+            </label>
+            <input id="file-input" type="file" accept="video/*" hidden/>
+            <p class="hint">Berkas akan diunggah ke penyimpanan.</p>
+          </div>
+          <p class="status-note" id="upload-status" data-state="ok" hidden></p>
+        </div>
+      </section>
+
+      <section class="card" aria-labelledby="step-title">
+        <div class="card-head">
+          <div class="step-chip" aria-hidden="true">2</div>
+          <div>
+            <h2 class="card-title" id="step-title">Langkah editing</h2>
+            <p class="card-sub">Pilih opsi yang ingin diterapkan.</p>
+          </div>
+        </div>
+        <div class="card-body">
+          <div class="row">
+            <div class="field">
+              <label class="field-label" for="opt-trim-preset">Potong (trim)</label>
+              <select id="opt-trim-preset" class="control">
+                <option value="none">Tanpa trim</option>
+                <option value="preset">Preset 10 detik</option>
+                <option value="custom">Manual</option>
+              </select>
+            </div>
+            <div class="field">
+              <label class="field-label" for="opt-trim-start">Mulai (detik)</label>
+              <input id="opt-trim-start" class="control" type="number" min="0" step="0.1" value="0"/>
+            </div>
+            <div class="field">
+              <label class="field-label" for="opt-trim-end">Selesai (detik)</label>
+              <input id="opt-trim-end" class="control" type="number" min="0.5" step="0.1" value="10"/>
+            </div>
+          </div>
+          <div class="row">
+            <div class="field">
+              <label class="field-label" for="opt-aspect">Rasio layar</label>
+              <select id="opt-aspect" class="control">
+                <option value="keep">Pertahankan asli</option>
+                <option value="9:16">9:16 (vertikal)</option>
+                <option value="1:1">1:1 (kotak)</option>
+                <option value="16:9">16:9 (horizontal)</option>
+              </select>
+            </div>
+            <div class="field">
+              <label class="field-label" for="opt-fit">Mode isi</label>
+              <select id="opt-fit" class="control">
+                <option value="crop">Crop</option>
+                <option value="pad">Pad</option>
+              </select>
+            </div>
+          </div>
+          <div class="row">
+            <div class="field">
+              <label class="field-label" for="opt-look">Warna</label>
+              <select id="opt-look" class="control">
+                <option value="warm">Warm</option>
+                <option value="cool">Cool</option>
+                <option value="vivid">Vivid</option>
+                <option value="none">Tanpa</option>
+              </select>
+            </div>
+            <div class="field">
+              <label class="field-label" for="opt-audio">Audio</label>
+              <select id="opt-audio" class="control">
+                <option value="voice">Voice</option>
+                <option value="music">Musik</option>
+                <option value="none">Tanpa</option>
+              </select>
+            </div>
+          </div>
+          <div class="row">
+            <div class="field field--grow">
+              <label class="field-label" for="opt-graphics">Grafis</label>
+              <select id="opt-graphics" class="control">
+                <option value="hook">Overlay hook</option>
+                <option value="none">Tidak ada</option>
+              </select>
+            </div>
+            <div class="field field--grow">
+              <label class="field-label" for="opt-graphics-title">Teks judul</label>
+              <input id="opt-graphics-title" class="control" type="text" placeholder="mis. 3 kesalahan ini" autocomplete="off"/>
+            </div>
+          </div>
+          <div class="row">
+            <div class="field">
+              <label class="field-label" for="opt-captions">Subtitle</label>
+              <select id="opt-captions" class="control">
+                <option value="bold">Burn captions (bold)</option>
+                <option value="soft">Burn captions (soft)</option>
+                <option value="none">Tidak ada</option>
+              </select>
+            </div>
+            <div class="field">
+              <label class="field-label" for="opt-transition">Transisi</label>
+              <select id="opt-transition" class="control">
+                <option value="fade">Fade</option>
+                <option value="cut">Cut</option>
+                <option value="slide">Slide</option>
+              </select>
+            </div>
+          </div>
+          <div class="row">
+            <div class="field">
+              <label class="field-label" for="opt-speed">Kecepatan</label>
+              <select id="opt-speed" class="control">
+                <option value="1">1x</option>
+                <option value="1.5">1.5x</option>
+                <option value="2">2x</option>
+              </select>
+            </div>
+            <div class="field">
+              <label class="field-label" for="opt-quality">Kualitas</label>
+              <select id="opt-quality" class="control">
+                <option value="high">Tinggi</option>
+                <option value="medium">Sedang</option>
+                <option value="low">Rendah</option>
+              </select>
+            </div>
+            <div class="field">
+              <label class="field-label" for="opt-deliver">Ekspor untuk</label>
+              <select id="opt-deliver" class="control">
+                <option value="reels">Reels</option>
+                <option value="tiktok">TikTok</option>
+                <option value="shorts">Shorts</option>
+                <option value="youtube">YouTube</option>
+                <option value="x">X</option>
+                <option value="linkedin">LinkedIn</option>
+                <option value="facebook">Facebook</option>
+                <option value="prores">ProRes</option>
+              </select>
+            </div>
+          </div>
+          <div class="row">
+            <div class="field">
+              <label class="field-label" for="opt-gpu">GPU</label>
+              <select id="opt-gpu" class="control">
+                <option value="auto">Otomatis</option>
+                <option value="rtx4090">RTX 4090</option>
+                <option value="rtx3090">RTX 3090</option>
+                <option value="a100">A100</option>
+              </select>
+            </div>
+          </div>
+          <div class="actions">
+            <button id="start" class="btn btn-primary" type="button">
+              <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+              Mulai proses
+            </button>
+            <button id="reset" class="btn btn-ghost" type="button">Setel ulang</button>
+          </div>
+          <p class="status-note" id="form-status" data-state="pending" hidden></p>
+        </div>
+      </section>
+    </div>
+
+    <aside class="col-side" aria-labelledby="jobs-title">
+      <section class="card">
+        <div class="card-head">
+          <div class="step-chip" aria-hidden="true">3</div>
+          <div>
+            <h2 class="card-title" id="jobs-title">Pekerjaan Saya</h2>
+            <p class="card-sub">Status dan hasil pekerjaan Anda.</p>
+          </div>
+        </div>
+        <div class="jobs-tools">
+          <input id="jobs-search" class="control search" type="search" placeholder="Cari pekerjaan..." autocomplete="off"/>
+          <select id="jobs-filter" class="control filter" aria-label="Filter status">
+            <option value="all">Semua</option>
+            <option value="queued">Dalam antrean</option>
+            <option value="provisioning">Menyiapkan GPU</option>
+            <option value="running">Diproses</option>
+            <option value="succeeded">Selesai</option>
+            <option value="failed">Gagal</option>
+            <option value="canceled">Dibatalkan</option>
+          </select>
+        </div>
+        <p class="jobs-count" id="jobs-count"></p>
+        <ul class="jobs" id="jobs"></ul>
+      </section>
+    </aside>
+  </main>
+</div>
+
+<div id="modal-backdrop" class="modal-backdrop" hidden>
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-head">
+      <div>
+        <h3 id="modal-title">Detail pekerjaan</h3>
+        <p class="modal-sub" id="modal-sub"></p>
+      </div>
+      <button id="modal-close" class="btn btn-ghost btn-sm" type="button" aria-label="Tutup">
+        <svg class="icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+    <div class="modal-body">
+      <div>
+        <p class="modal-section-title">Langkah yang akan dijalankan</p>
+        <ol class="steps" id="modal-steps"></ol>
+      </div>
+      <div>
+        <p class="modal-section-title">Log worker</p>
+        <pre class="log" id="modal-log"></pre>
+      </div>
+    </div>
+    <div class="modal-foot">
+      <button id="modal-cancel" class="btn btn-ghost" type="button">Batalkan</button>
+      <button id="modal-download" class="btn btn-primary" type="button">Unduh hasil</button>
+      <button id="modal-close2" class="btn btn-ghost" type="button">Tutup</button>
+    </div>
+  </div>
+</div><script>
+(() => {
+const el = (id) => document.getElementById(id);
+const STATUS_LABEL = {queued:"Dalam antrean",provisioning:"Menyiapkan GPU",running:"Diproses",succeeded:"Selesai",failed:"Gagal",canceled:"Dibatalkan"};
+const STATUS_SUMMARY = {queued:"Menunggu giliran",provisioning:"Menyiapkan mesin",running:"Sedang diproses",succeeded:"Hasil siap diunduh",failed:"Berhenti karena galat",canceled:"Dihentikan pengguna"};
+const ACTIVE = ["queued","provisioning","running"];
+const make = (tag, attrs, html) => {
+  const f = document.createElement(tag);
+  if (attrs) for (const [k, v] of Object.entries(attrs)) {
+    if (k === "html") continue;
+    if (k === "dataset") for (const [dk, dv] of Object.entries(v)) f.dataset[dk] = dv;
+    else if (k === "style") for (const [sk, sv] of Object.entries(v)) f.style[sk] = sv;
+    else if (v !== null && v !== undefined) f[k] = v;
+  }
+  if (html !== undefined) f.innerHTML = html;
+  return f;
+};
+const statusClass = (s) => s === undefined ? "unknown" : s;
+const newId = () => { let r = ""; for (let i = 0; i < 24; i++) r += Math.floor(Math.random() * 16).toString(16); return r; };
+const shortId = (id) => (id || newId()).slice(0, 8);
+const formatTime = (s) => { const m = Math.floor(s / 60); const sec = (s % 60).toFixed(1); return `${m}:${sec.padStart(4, "0")}`; };
+const describeStep = (op, value, l2) => {
+  switch (op) {
+    case "trim": return `Trim ${formatTime(value.start)} - ${formatTime(value.end)}`;
+    case "fit": return `Reframe to ${value.aspect} (${value.mode})`;
+    case "look": return `Colour: ${value}`;
+    case "audio_clean": return `Audio: ${value}`;
+    case "graphics": return `Overlay template: ${l2.title || value}`;
+    case "captions": return `Burn captions (${value})`;
+    case "transition": return `Transition: ${value}`;
+    case "speed": return `Speed ${value}x`;
+    case "deliver": return `Export for ${value.preset} (${value.fit})`;
+    default: return op;
+  }
+};
+const setNote = (id, text, state) => {
+  const n = el(id); if (!n) return;
+  if (text) { n.textContent = text; n.dataset.state = state; n.hidden = false; }
+  else { n.hidden = true; n.textContent = ""; }
+};
+const clearNote = (id) => setNote(id, "", "");
+const setBusy = (ids, busy) => { for (const id of ids) { const e = el(id); if (e) e.classList.toggle("is-busy", busy); } };
+const val = (id) => { const e = el(id); return e ? e.value : null; };
+const selectedJobId = { current: null };
+let thePoll = null;
+
+const showGate = () => {
+  el("gate").hidden = false; el("app").hidden = true;
+  clearNote("gate-note"); clearNote("form-status"); clearNote("upload-status");
+  if (thePoll) clearInterval(thePoll);
+  selectedJobId.current = null;
+};
+const showApp = () => {
+  el("gate").hidden = true; el("app").hidden = false;
+  const who = el("who"); if (who) who.textContent = "demo@hookclip.id";
+  renderJobs();
+};
+
+const buildSteps = () => {
+  const steps = [];
+  const preset = val("opt-trim-preset");
+  const start = parseFloat(val("opt-trim-start"));
+  const end = parseFloat(val("opt-trim-end"));
+  if (preset !== "none") {
+    if (!(end > start)) return { error: "Detik selesai harus lebih besar dari detik mulai." };
+    if (end - start < 0.5) return { error: "Potongan harus minimal 0,5 detik." };
+    steps.push({ op: "trim", value: { start, end } });
+  }
+  const aspect = val("opt-aspect");
+  if (aspect !== "keep") steps.push({ op: "fit", value: { aspect, mode: val("opt-fit") } });
+  const look = val("opt-look");
+  if (look !== "none") steps.push({ op: "look", value: look });
+  const audio = val("opt-audio");
+  if (audio !== "none") steps.push({ op: "audio_clean", value: audio });
+  const graphics = val("opt-graphics");
+  if (graphics !== "none") {
+    const title = (val("opt-graphics-title") || "").trim();
+    if (!title) return { error: "Isi teks judul, atau pilih 'Tidak ada'." };
+    steps.push({ op: "graphics", value: graphics, l2: { title } });
+  }
+  const captions = val("opt-captions");
+  if (captions !== "none") {
+    if (!val("file-input") || !val("file-input").files || !val("file-input").files.length) return { error: "Subtitle butuh berkas .srt yang ikut diunggah." };
+    steps.push({ op: "captions", value: captions });
+  }
+  const transition = val("opt-transition");
+  if (transition !== "none") steps.push({ op: "transition", value: transition });
+  const speed = parseFloat(val("opt-speed"));
+  if (speed !== 1) steps.push({ op: "speed", value: speed });
+  steps.push({ op: "deliver", value: { preset: val("opt-deliver"), fit: "pad" } });
+  return { steps };
+};const makeJob = (status, opts = {}) => {
+  const id = opts.id || newId();
+  const now = Date.now();
+  const created = opts.created || new Date(now - 3600e3 * 2).toISOString();
+  const updated = opts.updated || new Date(now - 3600e3 * 1.5).toISOString();
+  const job = {
+    job_id: id,
+    status,
+    created_at: created,
+    updated_at: updated,
+    error: opts.error || null,
+    progress: opts.progress || null,
+    outputs: opts.outputs || [],
+    steps: opts.steps || [],
+    log: opts.log || ""
+  };
+  return job;
+};
+const seedJobs = () => {
+  const jobs = [];
+  jobs.push(makeJob("succeeded", {
+    id: "a1b2c3d4e5f60718293a4b5c6d7e8f90",
+    created: new Date(Date.now() - 3600e3 * 26).toISOString(),
+    updated: new Date(Date.now() - 3600e3 * 25).toISOString(),
+    steps: [
+      { op: "trim", value: { start: 0, end: 10 } },
+      { op: "fit", value: { aspect: "9:16", mode: "crop" } },
+      { op: "look", value: "warm" },
+      { op: "audio_clean", value: "voice" },
+      { op: "graphics", value: "hook", l2: { title: "3 kesalahan ini" } },
+      { op: "captions", value: "bold" },
+      { op: "transition", value: "fade" },
+      { op: "speed", value: 2 },
+      { op: "deliver", value: { preset: "reels", fit: "pad" } }
+    ],
+    log: "job accepted and queued\ninstance i-7f3a created\ninstance i-7f3a running on RTX 4090\nrenting RTX 4090 at $0.42/h (16 cores, 200 GB disk, 1200 Mbps down)\nworker log:\n[00:00.1] trim 0:00.0 - 0:10.0\n[00:02.4] reframe to 9:16 (crop)\n[00:03.1] colour: warm\n[00:03.6] audio: voice\n[00:04.0] overlay template: 3 kesalahan ini\n[00:04.5] burn captions (bold)\n[00:05.0] transition: fade\n[00:05.4] speed 2x\n[00:06.0] export for reels (pad)\ninstance i-7f3a destroyed\njob succeeded",
+    outputs: [
+      { kind: "video", name: "result.mp4", url: "/api/jobs/a1b2c3d4e5f60718293a4b5c6d7e8f90/download/result.mp4", bytes: 4821356 },
+      { kind: "log", name: "worker.log", url: "/api/jobs/a1b2c3d4e5f60718293a4b5c6d7e8f90/download/worker.log", bytes: 2048 }
+    ]
+  }));
+  jobs.push(makeJob("running", {
+    id: "b2c3d4e5f60718293a4b5c6d7e8f901",
+    created: new Date(Date.now() - 900e3).toISOString(),
+    updated: new Date(Date.now() - 20e3).toISOString(),
+    progress: { step_index: 2, step_total: 6, label: "Reframe to 9:16 (crop)" },
+    steps: [
+      { op: "trim", value: { start: 0, end: 10 } },
+      { op: "fit", value: { aspect: "9:16", mode: "crop" } },
+      { op: "look", value: "vivid" },
+      { op: "audio_clean", value: "voice" },
+      { op: "captions", value: "soft" },
+      { op: "deliver", value: { preset: "tiktok", fit: "pad" } }
+    ],
+    log: "job accepted and queued\ninstance i-91ab created\ninstance i-91ab running on RTX 3090\nrenting RTX 3090 at $0.28/h (12 cores, 100 GB disk, 900 Mbps down)\nworker log:\n[00:00.1] trim 0:00.0 - 0:10.0\n[00:02.0] reframe to 9:16 (crop)\n[00:02.6] colour: vivid\n[00:03.0] audio: voice\n[00:03.4] burn captions (soft)\n[00:03.8] export for tiktok (pad)\ninstance i-91ab destroyed\njob succeeded"
+  }));
+  jobs.push(makeJob("provisioning", {
+    id: "c3d4e5f60718293a4b5c6d7e8f9012",
+    created: new Date(Date.now() - 300e3).toISOString(),
+    updated: new Date(Date.now() - 10e3).toISOString(),
+    progress: { step_index: 0, step_total: 3, label: "Menyiapkan mesin" },
+    steps: [
+      { op: "fit", value: { aspect: "1:1", mode: "pad" } },
+      { op: "look", value: "cool" },
+      { op: "deliver", value: { preset: "youtube", fit: "pad" } }
+    ],
+    log: "job accepted and queued\ninstance i-44cd created\ninstance i-44cd running on A100\nrenting A100 at $1.10/h (24 cores, 400 GB disk, 2000 Mbps down)\nworker log:\n[00:00.1] preparing instance\n[00:00.4] pulling ffmpeg-skill image\n[00:01.2] warming up GPU\n[00:01.9] ready\ninstance i-44cd destroyed\njob succeeded"
+  }));
+  jobs.push(makeJob("failed", {
+    id: "d4e5f60718293a4b5c6d7e8f90123",
+    created: new Date(Date.now() - 7200e3).toISOString(),
+    updated: new Date(Date.now() - 7000e3).toISOString(),
+    error: "ffmpeg: Invalid argument: -vf scale=9:16:width must be divisible by 2",
+    progress: null,
+    steps: [
+      { op: "trim", value: { start: 0, end: 10 } },
+      { op: "fit", value: { aspect: "9:16", mode: "crop" } },
+      { op: "look", value: "warm" },
+      { op: "deliver", value: { preset: "reels", fit: "pad" } }
+    ],
+    log: "job accepted and queued\ninstance i-55ef created\ninstance i-55ef running on RTX 4090\nrenting RTX 4090 at $0.42/h (16 cores, 200 GB disk, 1200 Mbps down)\nworker log:\n[00:00.1] trim 0:00.0 - 0:10.0\n[00:02.4] reframe to 9:16 (crop)\n[00:02.9] ffmpeg: Invalid argument: -vf scale=9:16:width must be divisible by 2\n[00:03.0] attempt 1 failed, requeueing\ninstance i-55ef destroyed\nattempt budget is spent; job failed",
+    outputs: []
+  }));
+  jobs.push(makeJob("canceled", {
+    id: "e5f60718293a4b5c6d7e8f9012345",
+    created: new Date(Date.now() - 10800e3).toISOString(),
+    updated: new Date(Date.now() - 10500e3).toISOString(),
+    progress: { step_index: 1, step_total: 4, label: "Colour: warm" },
+    steps: [
+      { op: "trim", value: { start: 0, end: 10 } },
+      { op: "fit", value: { aspect: "9:16", mode: "crop" } },
+      { op: "look", value: "warm" },
+      { op: "deliver", value: { preset: "x", fit: "pad" } }
+    ],
+    log: "job accepted and queued\ninstance i-66ab created\ninstance i-66ab running on RTX 3090\nrenting RTX 3090 at $0.28/h (12 cores, 100 GB disk, 900 Mbps down)\nworker log:\n[00:00.1] trim 0:00.0 - 0:10.0\n[00:02.0] reframe to 9:16 (crop)\n[00:02.5] color: warm\n[00:02.6] canceled by user\ninstance i-66ab destroyed\njob canceled",
+    outputs: []
+  }));
+  return jobs;
+};
+const jobs = seedJobs();const matchesFilter = (job, filter) => filter === "all" || job.status === filter;
+const matchesSearch = (job, term) => {
+  if (!term.trim()) return true;
+  const q = term.toLowerCase();
+  return job.job_id.toLowerCase().includes(q) || (job.progress && job.progress.label && job.progress.label.toLowerCase().includes(q));
+};
+const visibleJobs = () => {
+  const filter = val("jobs-filter") || "all";
+  const term = val("jobs-search") || "";
+  return jobs.filter((j) => matchesFilter(j, filter) && matchesSearch(j, term));
+};
+const renderJob = (job) => {
+  const li = make("li", { className: `job ${statusClass(job.status)}` });
+  const head = make("div", { className: "job-head" });
+  const idEl = make("code", { className: "job-id", role: "button", tabIndex: 0, title: "Lihat detail" }, shortId(job.job_id));
+  idEl.addEventListener("click", () => openModal(job));
+  idEl.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); openModal(job); } });
+  head.appendChild(idEl);
+  head.appendChild(make("span", { className: `badge ${statusClass(job.status)}` }, STATUS_LABEL[job.status] || job.status));
+  li.appendChild(head);
+  const meta = [];
+  if (job.progress && job.progress.step_total > 0) meta.push(`${job.progress.step_total} langkah`);
+  else meta.push(STATUS_SUMMARY[job.status] || "");
+  if (job.status === "running" && job.progress) {
+    meta.push(`langkah ${job.progress.step_index + 1}/${job.progress.step_total}`);
+    if (job.progress.label) meta.push(job.progress.label);
+  }
+  li.appendChild(make("p", { className: "job-meta" }, meta.filter(Boolean).join(" · ")));
+  if (job.status === "running" && job.progress && job.progress.step_total > 0) {
+    const p = Math.max(0, Math.min(1, (job.progress.step_index + 1) / job.progress.step_total));
+    const track = make("div", { className: "job-progress", role: "progressbar", ariaValueMin: "0", ariaValueMax: String(job.progress.step_total), ariaValueNow: String(job.progress.step_index + 1), ariaLabel: "Progres langkah" });
+    const bar = make("div", { className: "job-progress-bar" });
+    bar.style.setProperty("--p", String(p));
+    track.appendChild(bar);
+    li.appendChild(track);
+  }
+  if (job.error) li.appendChild(make("p", { className: "job-error" }, job.error));
+  const actions = make("div", { className: "job-actions" });
+  if (job.status === "succeeded" && job.outputs && job.outputs.length) {
+    for (const out of job.outputs) {
+      const a = make("a", { className: "btn btn-sm", href: "#", download: out.name }, `Unduh ${out.name}`);
+      a.addEventListener("click", (e) => { e.preventDefault(); downloadMock(out.name); });
+      actions.appendChild(a);
+    }
+  }
+  if (ACTIVE.includes(job.status)) {
+    const b = make("button", { className: "btn btn-ghost btn-sm", type: "button" }, "Batalkan");
+    b.addEventListener("click", () => { b.disabled = true; b.textContent = "Membatalkan..."; setTimeout(() => { job.status = "canceled"; job.progress = null; job.log += "\ncanceled by user"; renderJobs(); }, 400); });
+    actions.appendChild(b);
+  }
+  const d = make("button", { className: "btn btn-ghost btn-sm", type: "button" }, "Detail");
+  d.addEventListener("click", () => openModal(job));
+  actions.appendChild(d);
+  li.appendChild(actions);
+  return li;
+};
+const renderJobs = () => {
+  const list = el("jobs"); if (!list) return;
+  list.innerHTML = "";
+  const vis = visibleJobs();
+  const count = el("jobs-count");
+  if (count) count.textContent = vis.length ? `${vis.length} pekerjaan` : "";
+  if (!jobs.length) {
+    const li = make("li", { className: "job job--empty" });
+    li.appendChild(make("p", { className: "empty-title" }, "Belum ada pekerjaan"));
+    li.appendChild(make("p", { className: "empty-sub" }, "Atur opsi di kiri lalu tekan \u201cMulai proses\u201d."));
+    list.appendChild(li);
+    return;
+  }
+  if (!vis.length) {
+    const li = make("li", { className: "job job--empty" });
+    li.appendChild(make("p", { className: "empty-title" }, "Tidak ada hasil"));
+    li.appendChild(make("p", { className: "empty-sub" }, "Coba ubah kata kunci atau filter status."));
+    list.appendChild(li);
+    return;
+  }
+  for (const job of vis) list.appendChild(renderJob(job));
+};
+const downloadMock = (name) => {
+  const blob = new Blob([`HookClip demo output: ${name}\n`], { type: "text/plain" });
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement("a");
+  a.href = url; a.download = name; document.body.appendChild(a); a.click();
+  a.remove(); setTimeout(() => URL.revokeObjectURL(url), 1000);
+};
+const openModal = (job) => {
+  selectedJobId.current = job.job_id;
+  el("modal-sub").textContent = job.job_id;
+  const stepsEl = el("modal-steps"); stepsEl.innerHTML = "";
+  (job.steps || []).forEach((s, i) => {
+    const li = make("li");
+    li.appendChild(make("span", { className: "n" }, String(i + 1)));
+    li.appendChild(make("span", {}, describeStep(s.op, s.value, s.l2 || {})));
+    stepsEl.appendChild(li);
+  });
+  if (!(job.steps || []).length) stepsEl.appendChild(make("li", {}, "Tidak ada langkah tercatat."));
+  el("modal-log").textContent = job.log || "(belum ada log)";
+  const dl = el("modal-download");
+  const hasOut = job.status === "succeeded" && job.outputs && job.outputs.length;
+  dl.hidden = !hasOut;
+  dl.onclick = () => { if (hasOut) downloadMock(job.outputs[0].name); };
+  const cancel = el("modal-cancel");
+  cancel.hidden = !ACTIVE.includes(job.status);
+  cancel.onclick = () => { job.status = "canceled"; job.progress = null; job.log += "\ncanceled by user"; closeModal(); renderJobs(); };
+  el("modal-backdrop").hidden = false;
+  el("modal-close").focus();
+};
+const closeModal = () => { el("modal-backdrop").hidden = true; selectedJobId.current = null; };
+const advanceJob = (job) => {
+  if (job.status === "queued") { job.status = "provisioning"; job.progress = { step_index: 0, step_total: job.steps.length, label: "Menyiapkan mesin" }; job.log += "\ninstance i-" + shortId() + " created"; return; }
+  if (job.status === "provisioning") { job.status = "running"; job.progress = { step_index: 0, step_total: job.steps.length, label: describeStep(job.steps[0].op, job.steps[0].value, job.steps[0].l2 || {}) }; job.log += "\ninstance i-" + shortId() + " running on RTX 4090"; return; }
+  if (job.status === "running") {
+    const idx = job.progress ? job.progress.step_index : 0;
+    if (idx + 1 < job.steps.length) {
+      const next = job.steps[idx + 1];
+      job.progress = { step_index: idx + 1, step_total: job.steps.length, label: describeStep(next.op, next.value, next.l2 || {}) };
+      job.log += "\n[00:0" + (idx + 2) + ".0] " + describeStep(next.op, next.value, next.l2 || {}).toLowerCase();
+    } else {
+      job.status = "succeeded"; job.progress = null;
+      job.log += "\ninstance i-" + shortId() + " destroyed\njob succeeded";
+      job.outputs = [
+        { kind: "video", name: "result.mp4", url: "/api/jobs/" + job.job_id + "/download/result.mp4", bytes: 4821356 },
+        { kind: "log", name: "worker.log", url: "/api/jobs/" + job.job_id + "/download/worker.log", bytes: 2048 }
+      ];
+    }
+  }
+};
+const schedulePoll = () => {
+  if (thePoll) clearInterval(thePoll);
+  thePoll = setInterval(() => {
+    let changed = false;
+    for (const job of jobs) if (ACTIVE.includes(job.status)) { advanceJob(job); changed = true; }
+    if (changed) renderJobs();
+  }, 1400);
+};const bind = () => {
+  el("demo-signin").addEventListener("click", () => {
+    const b = el("demo-signin"); b.disabled = true; b.textContent = "Memeriksa sesi...";
+    setTimeout(() => { b.disabled = false; b.textContent = "Masuk dengan demo"; showApp(); }, 450);
+  });
+  el("signout").addEventListener("click", () => {
+    jobs.length = 0; selectedJobId.current = null;
+    if (thePoll) clearInterval(thePoll); thePoll = null;
+    showGate();
+  });
+  el("source-kind").addEventListener("change", (e) => {
+    const isUrl = e.target.value === "url";
+    el("source-url").hidden = !isUrl;
+    el("source-upload").hidden = isUrl;
+    clearNote("upload-status");
+  });
+  el("file-input").addEventListener("change", (e) => {
+    const f = e.target.files && e.target.files[0];
+    if (f) setNote("upload-status", `Berkas terpilih: ${f.name} (${(f.size / 1048576).toFixed(1)} MB)`, "ok");
+    else clearNote("upload-status");
+  });
+  el("start").addEventListener("click", () => {
+    const kind = val("source-kind");
+    if (kind === "url" && !val("url-input").trim()) { setNote("form-status", "Isi tautan video.", "error"); return; }
+    if (kind === "upload" && !(el("file-input").files && el("file-input").files.length)) { setNote("form-status", "Pilih satu berkas video.", "error"); return; }
+    const built = buildSteps();
+    if (built.error) { setNote("form-status", built.error, "error"); return; }
+    const job = makeJob("queued", {
+      id: newId(),
+      created: new Date().toISOString(),
+      updated: new Date().toISOString(),
+      steps: built.steps,
+      log: "job accepted and queued",
+      progress: { step_index: 0, step_total: built.steps.length, label: "Menunggu giliran" }
+    });
+    jobs.unshift(job);
+    selectedJobId.current = job.job_id;
+    setNote("form-status", `Pekerjaan ${shortId(job.job_id)} masuk antrean.`, "ok");
+    renderJobs();
+    schedulePoll();
+  });
+  el("reset").addEventListener("click", () => {
+    for (const id of ["opt-trim-preset", "opt-aspect", "opt-fit", "opt-look", "opt-audio", "opt-graphics", "opt-captions", "opt-transition", "opt-speed", "opt-quality", "opt-deliver", "opt-gpu"]) {
+      const e = el(id); if (e) e.selectedIndex = 0;
+    }
+    el("opt-trim-start").value = "0"; el("opt-trim-end").value = "10";
+    el("opt-graphics-title").value = ""; el("url-input").value = ""; el("file-input").value = "";
+    el("source-kind").value = "url";
+    el("source-url").hidden = false; el("source-upload").hidden = true;
+    clearNote("upload-status"); clearNote("form-status");
+  });
+  el("jobs-search").addEventListener("input", renderJobs);
+  el("jobs-filter").addEventListener("change", renderJobs);
+  el("theme-toggle").addEventListener("click", () => {
+    const root = document.documentElement;
+    const light = root.dataset.theme === "light";
+    root.dataset.theme = light ? "dark" : "light";
+    el("theme-toggle").querySelector(".theme-label").textContent = light ? "Terang" : "Gelap";
+  });
+  el("modal-close").addEventListener("click", closeModal);
+  el("modal-close2").addEventListener("click", closeModal);
+  el("modal-backdrop").addEventListener("click", (e) => { if (e.target === el("modal-backdrop")) closeModal(); });
+  document.addEventListener("keydown", (e) => { if (e.key === "Escape" && !el("modal-backdrop").hidden) closeModal(); });
+};
+bind();
+renderJobs();
+schedulePoll();
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,255 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: ui-sans-serif, system-ui, "Segoe UI", Helvetica, Arial, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, "Cascadia Mono", Consolas, monospace;
+  --font-heading: var(--font-sans);
+  --color-sidebar-ring: var(--sidebar-ring);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar: var(--sidebar);
+  --color-chart-5: var(--chart-5);
+  --color-chart-4: var(--chart-4);
+  --color-chart-3: var(--chart-3);
+  --color-chart-2: var(--chart-2);
+  --color-chart-1: var(--chart-1);
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
+  --radius-2xl: calc(var(--radius) * 1.8);
+  --radius-3xl: calc(var(--radius) * 2.2);
+  --radius-4xl: calc(var(--radius) * 2.6);
+  --animate-orbit: orbit calc(var(--duration)*1s) linear infinite;
+  --animate-background-position-spin: background-position-spin 3000ms infinite alternate;
+  --animate-rainbow: rainbow var(--speed, 2s) infinite linear;
+  --animate-shiny-text: shiny-text 8s infinite;
+  --color-color-5: var(--color-5);
+  --color-color-4: var(--color-4);
+  --color-color-3: var(--color-3);
+  --color-color-2: var(--color-2);
+  --color-color-1: var(--color-1);
+  @keyframes orbit {
+  0% {
+    transform: rotate(calc(var(--angle) * 1deg)) translateY(calc(var(--radius) * 1px)) rotate(calc(var(--angle) * -1deg));
+    }
+  100% {
+    transform: rotate(calc(var(--angle) * 1deg + 360deg)) translateY(calc(var(--radius) * 1px)) rotate(calc((var(--angle) * -1deg) - 360deg));
+    }
+  }
+  @keyframes background-position-spin {
+  0% {
+    background-position: top center;
+    }
+  100% {
+    background-position: bottom center;
+    }
+  }
+  @keyframes rainbow {
+  0% {
+    background-position: 0%;
+    }
+  100% {
+    background-position: 200%;
+    }
+  }
+  @keyframes shiny-text {
+  0%, 90%, 100% {
+    background-position: calc(-100% - var(--shiny-width)) 0;
+    }
+  30%, 60% {
+    background-position: calc(100% + var(--shiny-width)) 0;
+    }
+  }
+}
+
+:root {
+  color-scheme: light;
+  --background: oklch(0.97 0.004 95);
+  --foreground: oklch(0.18 0.005 95);
+  --card: oklch(1 0 0);
+  --card-foreground: oklch(0.18 0.005 95);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.18 0.005 95);
+  --primary: oklch(0.62 0.17 128);
+  --primary-foreground: oklch(0.99 0.004 95);
+  --secondary: oklch(0.62 0.16 45);
+  --secondary-foreground: oklch(0.99 0.004 95);
+  --muted: oklch(0.93 0.004 95);
+  --muted-foreground: oklch(0.45 0.006 95);
+  --accent: oklch(0.93 0.01 95);
+  --accent-foreground: oklch(0.18 0.005 95);
+  --destructive: oklch(0.55 0.2 27);
+  --border: oklch(0.18 0.005 95 / 14%);
+  --input: oklch(0.18 0.005 95 / 18%);
+  --ring: oklch(0.62 0.17 128 / 55%);
+  --chart-1: oklch(0.62 0.17 128);
+  --chart-2: oklch(0.62 0.16 45);
+  --chart-3: oklch(0.45 0.006 95);
+  --chart-4: oklch(0.6 0.005 95);
+  --chart-5: oklch(0.78 0.004 95);
+  --radius: 0.25rem;
+  --sidebar: oklch(0.97 0.004 95);
+  --sidebar-foreground: oklch(0.18 0.005 95);
+  --sidebar-primary: oklch(0.62 0.17 128);
+  --sidebar-primary-foreground: oklch(0.99 0.004 95);
+  --sidebar-accent: oklch(0.93 0.004 95);
+  --sidebar-accent-foreground: oklch(0.18 0.005 95);
+  --sidebar-border: oklch(0.18 0.005 95 / 14%);
+  --sidebar-ring: oklch(0.62 0.17 128 / 55%);
+  --color-1: oklch(0.86 0.19 128);
+  --color-2: oklch(0.68 0.19 45);
+  --color-3: oklch(0.75 0.09 128);
+  --color-4: oklch(0.6 0.08 45);
+  --color-5: oklch(0.68 0.006 95);
+}
+
+.dark {
+  color-scheme: dark;
+  --background: oklch(0.16 0.004 90);
+  --foreground: oklch(0.95 0.008 95);
+  --card: oklch(0.20 0.004 90);
+  --card-foreground: oklch(0.95 0.008 95);
+  --popover: oklch(0.22 0.004 90);
+  --popover-foreground: oklch(0.95 0.008 95);
+  --primary: oklch(0.86 0.19 128);
+  --primary-foreground: oklch(0.16 0.004 90);
+  --secondary: oklch(0.68 0.19 45);
+  --secondary-foreground: oklch(0.16 0.004 90);
+  --muted: oklch(0.24 0.004 90);
+  --muted-foreground: oklch(0.68 0.006 95);
+  --accent: oklch(0.28 0.01 95);
+  --accent-foreground: oklch(0.95 0.008 95);
+  --destructive: oklch(0.62 0.21 27);
+  --border: oklch(1 0 0 / 12%);
+  --input: oklch(1 0 0 / 16%);
+  --ring: oklch(0.86 0.19 128 / 55%);
+  --chart-1: oklch(0.86 0.19 128);
+  --chart-2: oklch(0.68 0.19 45);
+  --chart-3: oklch(0.68 0.006 95);
+  --chart-4: oklch(0.48 0.005 95);
+  --chart-5: oklch(0.34 0.004 90);
+  --sidebar: oklch(0.18 0.004 90);
+  --sidebar-foreground: oklch(0.95 0.008 95);
+  --sidebar-primary: oklch(0.86 0.19 128);
+  --sidebar-primary-foreground: oklch(0.16 0.004 90);
+  --sidebar-accent: oklch(0.28 0.01 95);
+  --sidebar-accent-foreground: oklch(0.95 0.008 95);
+  --sidebar-border: oklch(1 0 0 / 12%);
+  --sidebar-ring: oklch(0.86 0.19 128 / 55%);
+  --color-1: oklch(0.86 0.19 128);
+  --color-2: oklch(0.68 0.19 45);
+  --color-3: oklch(0.75 0.09 128);
+  --color-4: oklch(0.6 0.08 45);
+  --color-5: oklch(0.68 0.006 95);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+  html {
+    @apply font-sans;
+  }
+}
+
+@layer components {
+  .kicker {
+    @apply font-mono text-[10px] uppercase tracking-[0.18em] text-muted-foreground;
+  }
+  .index-num {
+    @apply font-mono text-[11px] uppercase tracking-[0.14em] text-primary;
+  }
+  .hairline {
+    @apply border-t border-border;
+  }
+  .grid-paper {
+    background-image:
+      linear-gradient(to right, var(--border) 1px, transparent 1px),
+      linear-gradient(to bottom, var(--border) 1px, transparent 1px);
+    background-size: 48px 48px;
+  }
+}
+  ::view-transition-old(root), ::view-transition-new(root) {
+    animation: none;
+    mix-blend-mode: normal;
+}
+@property --rainbow-angle {
+  syntax: "<angle>";
+  initial-value: 0deg;
+  inherits: false;
+}
+/* Animated conic-gradient border for selected cards; @property is needed so the angle can be animated. */
+.rainbow-ring {
+  position: relative;
+}
+.rainbow-ring::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  padding: 1px;
+  background: conic-gradient(
+    from var(--rainbow-angle, 0deg),
+    oklch(0.86 0.19 128),
+    oklch(0.68 0.19 45),
+    oklch(0.86 0.19 128)
+  );
+  -webkit-mask:
+    linear-gradient(#000 0 0) content-box,
+    linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  pointer-events: none;
+  animation: rainbow-spin 6s linear infinite;
+}
+@keyframes rainbow-spin {
+  to {
+    --rainbow-angle: 360deg;
+  }
+}
+/* shortcut: Magic UI orbit/keyframes do not honour prefers-reduced-motion; pauses orbital decoration for users who ask for less motion. */
+@media (prefers-reduced-motion: reduce) {
+  .animate-orbit,
+  .animate-shiny-text,
+  .animate-rainbow,
+  .animate-background-position-spin {
+    animation: none;
+  }
+  .rainbow-ring::before {
+    animation: none;
+  }
+  /* ShineBorder sets its animation inline; match on the generated keyframe name. */
+  [style*="shine-border-"] {
+    animation: none !important;
+  }
+}

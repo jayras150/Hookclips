@@ -1,0 +1,63 @@
+- generic [active] [ref=f10e1]:
+  - banner [ref=f10e2]:
+    - navigation "Navigasi utama" [ref=f10e3]:
+      - link "HookClip" [ref=f10e4] [cursor=pointer]:
+        - /url: /
+      - generic [ref=f10e10]:
+        - button "Ganti tema" [ref=f10e11]:
+          - generic [ref=f10e14]: Toggle theme
+        - link "Masuk" [ref=f10e15] [cursor=pointer]:
+          - /url: /sign-in
+  - main [ref=f10e16]:
+    - generic [ref=f10e19]:
+      - generic [ref=f10e20]: Editor video otomatis
+      - heading "Potong, rapikan, dan ekspor video otomatis" [level=1] [ref=f10e22]
+      - paragraph [ref=f10e23]: Unggah video atau tempel tautan, pilih langkah editing, dan mesin GPU HookClip menyiapkan klip siap unggah — tanpa satu baris perintah FFmpeg.
+      - generic [ref=f10e24]:
+        - link "Mulai Sekarang" [ref=f10e25] [cursor=pointer]:
+          - /url: /dashboard
+        - link "Lihat fitur" [ref=f10e26] [cursor=pointer]:
+          - /url: "#fitur"
+    - generic [ref=f10e27]:
+      - heading "Cara kerja" [level=2] [ref=f10e28]
+      - paragraph [ref=f10e29]: Tiga langkah; sisanya dikerjakan mesin.
+      - generic [ref=f10e31]:
+        - generic [ref=f10e34]:
+          - heading "Video masuk" [level=3] [ref=f10e38]
+          - paragraph [ref=f10e39]: Tautan publik atau unggahan langsung dari perangkat.
+        - generic [ref=f10e42]:
+          - heading "Mesin GPU HookClip" [level=3] [ref=f10e46]
+          - paragraph [ref=f10e47]: Potong, reframe, bersihkan audio, dan tulis judul.
+        - generic [ref=f10e50]:
+          - heading "Hasil siap unduh" [level=3] [ref=f10e53]
+          - paragraph [ref=f10e54]: Klip untuk Reels, Shorts, TikTok, dan platform lain.
+    - generic [ref=f10e55]:
+      - heading "Fitur" [level=2] [ref=f10e56]
+      - paragraph [ref=f10e57]: Semua opsi divalidasi server; tidak ada sintaks FFmpeg bebas.
+      - generic [ref=f10e58]:
+        - generic [ref=f10e60]:
+          - heading "Potong presisi" [level=3] [ref=f10e67]
+          - paragraph [ref=f10e68]: Tentukan detik mulai dan selesai; potongan minimal 0,5 detik dijaga otomatis.
+        - generic [ref=f10e70]:
+          - heading "Look & audio" [level=3] [ref=f10e74]
+          - paragraph [ref=f10e75]: Hangat, dingin, hitam-putih, atau lebih cerah, plus perjelas suara dan kurangi bising.
+        - generic [ref=f10e77]:
+          - heading "Judul & subtitle" [level=3] [ref=f10e80]
+          - paragraph [ref=f10e81]: Hook pembuka, judul utama, lower-third, atau subtitle karaoke dari berkas .srt.
+        - generic [ref=f10e83]:
+          - heading "Transisi & kecepatan" [level=3] [ref=f10e87]
+          - paragraph [ref=f10e88]: Fade halus sampai cepat, dan kecepatan dari 0,5x sampai 2x.
+        - generic [ref=f10e90]:
+          - generic:
+            - heading "Reframe 9:16 / 1:1 / 16:9" [level=3]
+            - paragraph: Ubah rasio dengan bingkai, potong tepi, atau latar blur — tanpa mengubah berkas asli.
+          - link "Coba di dashboard" [ref=f10e91] [cursor=pointer]:
+            - /url: /dashboard
+        - generic [ref=f10e94]:
+          - heading "Ekspor multi-platform" [level=3] [ref=f10e98]
+          - paragraph [ref=f10e99]: Satu render untuk Reels, TikTok, Shorts, YouTube, X, LinkedIn, Facebook, atau master ProRes.
+    - generic [ref=f10e101]:
+      - generic [ref=f10e102]: HookClip
+      - generic [ref=f10e108]: Editor video otomatis · 2026
+  - region "Notifications alt+T"
+  - alert [ref=f10e109]

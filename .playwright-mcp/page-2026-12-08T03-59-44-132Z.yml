@@ -1,0 +1,59 @@
+- generic [active] [ref=f1e1]:
+  - banner [ref=f1e2]:
+    - navigation "Main navigation" [ref=f1e3]:
+      - link "HookClip" [ref=f1e4] [cursor=pointer]:
+        - /url: /
+      - generic [ref=f1e5]:
+        - link "Editor" [ref=f1e6] [cursor=pointer]:
+          - /url: /dashboard
+        - link "Clips" [ref=f1e12] [cursor=pointer]:
+          - /url: /dashboard#clips
+        - link "Pricing" [ref=f1e16] [cursor=pointer]:
+          - /url: /pricing
+        - link "Home" [ref=f1e20] [cursor=pointer]:
+          - /url: /
+      - button "Toggle theme" [ref=f1e26]
+  - main [ref=f1e34]
+  - contentinfo [ref=f1e38]:
+    - generic [ref=f1e39]:
+      - generic [ref=f1e40]:
+        - link "HookClip" [ref=f1e41] [cursor=pointer]:
+          - /url: /
+        - paragraph [ref=f1e42]: Automatic video editing on rented GPUs. Clips ready for Reels, TikTok, and Shorts.
+      - navigation "Product links" [ref=f1e43]:
+        - heading "Product" [level=3] [ref=f1e44]
+        - list [ref=f1e45]:
+          - listitem [ref=f1e46]:
+            - link "Home" [ref=f1e47] [cursor=pointer]:
+              - /url: /
+          - listitem [ref=f1e48]:
+            - link "Dashboard" [ref=f1e49] [cursor=pointer]:
+              - /url: /dashboard
+      - navigation "Legal links" [ref=f1e50]:
+        - heading "Legal" [level=3] [ref=f1e51]
+        - list [ref=f1e52]:
+          - listitem [ref=f1e53]:
+            - link "Privacy Policy" [ref=f1e54] [cursor=pointer]:
+              - /url: /privacy
+          - listitem [ref=f1e55]:
+            - link "Terms of Service" [ref=f1e56] [cursor=pointer]:
+              - /url: /terms
+      - navigation "Support links" [ref=f1e57]:
+        - heading "Support" [level=3] [ref=f1e58]
+        - list [ref=f1e59]:
+          - listitem [ref=f1e60]:
+            - link "support@hookclip.pro" [ref=f1e61] [cursor=pointer]:
+              - /url: mailto:support@hookclip.pro
+    - paragraph [ref=f1e63]: © 2026 HookClip. All rights reserved.
+  - region "Notifications alt+T"
+  - generic [ref=f1e66]:
+    - generic [ref=f1e67]: Drag to move the badge to another corner. To move it with a keyboard, open Preferences and choose Position.
+    - generic [ref=f1e69]:
+      - button "Open Next.js Dev Tools" [ref=f1e70]
+      - button "Open 1 issue" [ref=f1e75]:
+        - generic [ref=f1e76]:
+          - generic [aria-hidden] [ref=f1e77]: "0"
+          - generic [ref=f1e78]: "1"
+        - text: Issue
+      - button "Collapse badge" [ref=f1e79]
+  - alert [ref=f1e82]
